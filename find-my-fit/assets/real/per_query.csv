@@ -1,0 +1,2881 @@
+condition,query,identity,group,rank
+HSV/full,q0000,0000,Outwear,114
+HSV/full,q0001,0001,Bags,29
+HSV/full,q0002,0002,Upper Body,62
+HSV/full,q0003,0003,Outwear,175
+HSV/full,q0004,0004,Lower Body,27
+HSV/full,q0005,0005,Whole Body,57
+HSV/full,q0006,0006,Bags,2
+HSV/full,q0007,0007,Whole Body,12
+HSV/full,q0008,0008,Bags,88
+HSV/full,q0009,0009,Lower Body,15
+HSV/full,q0010,0010,Upper Body,75
+HSV/full,q0011,0011,Bags,13
+HSV/full,q0012,0012,Lower Body,35
+HSV/full,q0013,0013,Outwear,179
+HSV/full,q0014,0014,Whole Body,207
+HSV/full,q0015,0015,Lower Body,5
+HSV/full,q0016,0016,Whole Body,3
+HSV/full,q0017,0017,Outwear,1
+HSV/full,q0018,0018,Lower Body,41
+HSV/full,q0019,0019,Lower Body,24
+HSV/full,q0020,0020,Whole Body,14
+HSV/full,q0021,0021,Upper Body,61
+HSV/full,q0022,0022,Whole Body,4
+HSV/full,q0023,0023,Lower Body,185
+HSV/full,q0024,0024,Outwear,3
+HSV/full,q0025,0025,Outwear,162
+HSV/full,q0026,0026,Head,48
+HSV/full,q0027,0027,Feet,33
+HSV/full,q0028,0028,Upper Body,30
+HSV/full,q0029,0029,Upper Body,26
+HSV/full,q0030,0030,Whole Body,1
+HSV/full,q0031,0031,Feet,13
+HSV/full,q0032,0032,Lower Body,107
+HSV/full,q0033,0033,Lower Body,62
+HSV/full,q0034,0034,Outwear,134
+HSV/full,q0035,0035,Outwear,62
+HSV/full,q0036,0036,Lower Body,123
+HSV/full,q0037,0037,Lower Body,157
+HSV/full,q0038,0038,Outwear,175
+HSV/full,q0039,0039,Lower Body,52
+HSV/full,q0040,0040,Lower Body,135
+HSV/full,q0041,0041,Whole Body,80
+HSV/full,q0042,0042,Whole Body,4
+HSV/full,q0043,0043,Upper Body,117
+HSV/full,q0044,0044,Feet,43
+HSV/full,q0045,0045,Waist,201
+HSV/full,q0046,0046,Upper Body,185
+HSV/full,q0047,0047,Outwear,49
+HSV/full,q0048,0048,Outwear,127
+HSV/full,q0049,0049,Bags,39
+HSV/full,q0050,0050,Lower Body,19
+HSV/full,q0051,0051,Lower Body,14
+HSV/full,q0052,0052,Whole Body,21
+HSV/full,q0053,0053,Lower Body,12
+HSV/full,q0054,0054,Lower Body,44
+HSV/full,q0055,0055,Bags,24
+HSV/full,q0056,0056,Lower Body,222
+HSV/full,q0057,0057,Whole Body,162
+HSV/full,q0058,0058,Upper Body,184
+HSV/full,q0059,0059,Bags,124
+HSV/full,q0060,0060,Lower Body,3
+HSV/full,q0061,0061,Outwear,159
+HSV/full,q0062,0062,Upper Body,7
+HSV/full,q0063,0063,Lower Body,219
+HSV/full,q0064,0064,Hands,43
+HSV/full,q0065,0065,Whole Body,1
+HSV/full,q0066,0066,Upper Body,178
+HSV/full,q0067,0067,Lower Body,2
+HSV/full,q0068,0068,Upper Body,1
+HSV/full,q0069,0069,Upper Body,240
+HSV/full,q0070,0070,Upper Body,8
+HSV/full,q0071,0071,Outwear,39
+HSV/full,q0072,0072,Lower Body,5
+HSV/full,q0073,0073,Lower Body,52
+HSV/full,q0074,0074,Whole Body,12
+HSV/full,q0075,0075,Outwear,46
+HSV/full,q0076,0076,Bags,64
+HSV/full,q0077,0077,Upper Body,17
+HSV/full,q0078,0078,Bags,61
+HSV/full,q0079,0079,Whole Body,91
+HSV/full,q0080,0080,Whole Body,44
+HSV/full,q0081,0081,Whole Body,10
+HSV/full,q0082,0082,Bags,36
+HSV/full,q0083,0083,Upper Body,6
+HSV/full,q0084,0084,Upper Body,111
+HSV/full,q0085,0085,Whole Body,40
+HSV/full,q0086,0086,Bags,161
+HSV/full,q0087,0087,Upper Body,229
+HSV/full,q0088,0088,Upper Body,7
+HSV/full,q0089,0089,Outwear,26
+HSV/full,q0090,0090,Feet,15
+HSV/full,q0091,0091,Upper Body,123
+HSV/full,q0092,0092,Feet,15
+HSV/full,q0093,0093,Whole Body,210
+HSV/full,q0094,0094,Outwear,111
+HSV/full,q0095,0095,Bags,168
+HSV/full,q0096,0096,Whole Body,25
+HSV/full,q0097,0097,Outwear,196
+HSV/full,q0098,0098,Upper Body,11
+HSV/full,q0099,0099,Whole Body,26
+HSV/full,q0100,0100,Bags,26
+HSV/full,q0101,0101,Outwear,53
+HSV/full,q0102,0102,Whole Body,13
+HSV/full,q0103,0103,Whole Body,26
+HSV/full,q0104,0104,Lower Body,60
+HSV/full,q0105,0105,Bags,54
+HSV/full,q0106,0106,Upper Body,20
+HSV/full,q0107,0107,Lower Body,20
+HSV/full,q0108,0108,Hands,113
+HSV/full,q0109,0109,Upper Body,4
+HSV/full,q0110,0110,Outwear,199
+HSV/full,q0111,0111,Lower Body,1
+HSV/full,q0112,0112,Upper Body,212
+HSV/full,q0113,0113,Outwear,16
+HSV/full,q0114,0114,Bags,33
+HSV/full,q0115,0115,Outwear,138
+HSV/full,q0116,0116,Upper Body,189
+HSV/full,q0117,0117,Lower Body,70
+HSV/full,q0118,0118,Lower Body,135
+HSV/full,q0119,0119,Lower Body,158
+HSV/full,q0120,0120,Upper Body,162
+HSV/full,q0121,0121,Outwear,153
+HSV/full,q0122,0122,Head,8
+HSV/full,q0123,0123,Lower Body,5
+HSV/full,q0124,0124,Whole Body,237
+HSV/full,q0125,0125,Bags,19
+HSV/full,q0126,0126,Outwear,31
+HSV/full,q0127,0127,Outwear,63
+HSV/full,q0128,0128,Bags,10
+HSV/full,q0129,0129,Outwear,25
+HSV/full,q0130,0130,Whole Body,25
+HSV/full,q0131,0131,Upper Body,106
+HSV/full,q0132,0132,Outwear,208
+HSV/full,q0133,0133,Whole Body,208
+HSV/full,q0134,0134,Upper Body,14
+HSV/full,q0135,0135,Outwear,150
+HSV/full,q0136,0136,Outwear,155
+HSV/full,q0137,0137,Waist,6
+HSV/full,q0138,0138,Whole Body,102
+HSV/full,q0139,0139,Outwear,92
+HSV/full,q0140,0140,Whole Body,48
+HSV/full,q0141,0141,Upper Body,58
+HSV/full,q0142,0142,Bags,80
+HSV/full,q0143,0143,Upper Body,71
+HSV/full,q0144,0144,Outwear,163
+HSV/full,q0145,0145,Outwear,71
+HSV/full,q0146,0146,Lower Body,151
+HSV/full,q0147,0147,Bags,2
+HSV/full,q0148,0148,Lower Body,28
+HSV/full,q0149,0149,Bags,10
+HSV/full,q0150,0150,Whole Body,1
+HSV/full,q0151,0151,Lower Body,70
+HSV/full,q0152,0152,Outwear,181
+HSV/full,q0153,0153,Upper Body,189
+HSV/full,q0154,0154,Upper Body,174
+HSV/full,q0155,0155,Upper Body,19
+HSV/full,q0156,0156,Outwear,172
+HSV/full,q0157,0157,Lower Body,58
+HSV/full,q0158,0158,Outwear,43
+HSV/full,q0159,0159,Lower Body,3
+HSV/full,q0160,0160,Whole Body,15
+HSV/full,q0161,0161,Upper Body,27
+HSV/full,q0162,0162,Outwear,18
+HSV/full,q0163,0163,Lower Body,40
+HSV/full,q0164,0164,Outwear,16
+HSV/full,q0165,0165,Outwear,24
+HSV/full,q0166,0166,Whole Body,51
+HSV/full,q0167,0167,Outwear,159
+HSV/full,q0168,0168,Outwear,34
+HSV/full,q0169,0169,Upper Body,167
+HSV/full,q0170,0170,Bags,8
+HSV/full,q0171,0171,Lower Body,1
+HSV/full,q0172,0172,Bags,151
+HSV/full,q0173,0173,Whole Body,109
+HSV/full,q0174,0174,Lower Body,25
+HSV/full,q0175,0175,Outwear,199
+HSV/full,q0176,0176,Lower Body,3
+HSV/full,q0177,0177,Bags,111
+HSV/full,q0178,0178,Lower Body,24
+HSV/full,q0179,0179,Whole Body,112
+HSV/full,q0180,0180,Upper Body,40
+HSV/full,q0181,0181,Outwear,4
+HSV/full,q0182,0182,Head,27
+HSV/full,q0183,0183,Upper Body,45
+HSV/full,q0184,0184,Whole Body,76
+HSV/full,q0185,0185,Whole Body,211
+HSV/full,q0186,0186,Bags,18
+HSV/full,q0187,0187,Lower Body,231
+HSV/full,q0188,0188,Bags,13
+HSV/full,q0189,0189,Whole Body,103
+HSV/full,q0190,0190,Bags,9
+HSV/full,q0191,0191,Outwear,13
+HSV/full,q0192,0192,Bags,61
+HSV/full,q0193,0193,Neck,33
+HSV/full,q0194,0194,Lower Body,5
+HSV/full,q0195,0195,Whole Body,77
+HSV/full,q0196,0196,Whole Body,151
+HSV/full,q0197,0197,Whole Body,30
+HSV/full,q0198,0198,Whole Body,17
+HSV/full,q0199,0199,Bags,10
+HSV/full,q0200,0200,Outwear,159
+HSV/full,q0201,0201,Lower Body,59
+HSV/full,q0202,0202,Whole Body,9
+HSV/full,q0203,0203,Lower Body,33
+HSV/full,q0204,0204,Lower Body,1
+HSV/full,q0205,0205,Lower Body,91
+HSV/full,q0206,0206,Outwear,234
+HSV/full,q0207,0207,Whole Body,14
+HSV/full,q0208,0208,Whole Body,3
+HSV/full,q0209,0209,Outwear,4
+HSV/full,q0210,0210,Whole Body,28
+HSV/full,q0211,0211,Upper Body,11
+HSV/full,q0212,0212,Bags,92
+HSV/full,q0213,0213,Whole Body,1
+HSV/full,q0214,0214,Upper Body,183
+HSV/full,q0215,0215,Outwear,1
+HSV/full,q0216,0216,Whole Body,17
+HSV/full,q0217,0217,Whole Body,48
+HSV/full,q0218,0218,Lower Body,48
+HSV/full,q0219,0219,Lower Body,192
+HSV/full,q0220,0220,Lower Body,74
+HSV/full,q0221,0221,Upper Body,170
+HSV/full,q0222,0222,Head,82
+HSV/full,q0223,0223,Outwear,143
+HSV/full,q0224,0224,Outwear,143
+HSV/full,q0225,0225,Whole Body,4
+HSV/full,q0226,0226,Upper Body,1
+HSV/full,q0227,0227,Outwear,219
+HSV/full,q0228,0228,Whole Body,13
+HSV/full,q0229,0229,Whole Body,23
+HSV/full,q0230,0230,Lower Body,61
+HSV/full,q0231,0231,Upper Body,16
+HSV/full,q0232,0232,Lower Body,20
+HSV/full,q0233,0233,Upper Body,194
+HSV/full,q0234,0234,Outwear,186
+HSV/full,q0235,0235,Bags,39
+HSV/full,q0236,0236,Whole Body,31
+HSV/full,q0237,0237,Outwear,162
+HSV/full,q0238,0238,Lower Body,112
+HSV/full,q0239,0239,Bags,79
+HOG/full,q0000,0000,Outwear,5
+HOG/full,q0001,0001,Bags,236
+HOG/full,q0002,0002,Upper Body,153
+HOG/full,q0003,0003,Outwear,28
+HOG/full,q0004,0004,Lower Body,42
+HOG/full,q0005,0005,Whole Body,141
+HOG/full,q0006,0006,Bags,99
+HOG/full,q0007,0007,Whole Body,20
+HOG/full,q0008,0008,Bags,193
+HOG/full,q0009,0009,Lower Body,17
+HOG/full,q0010,0010,Upper Body,93
+HOG/full,q0011,0011,Bags,222
+HOG/full,q0012,0012,Lower Body,75
+HOG/full,q0013,0013,Outwear,69
+HOG/full,q0014,0014,Whole Body,1
+HOG/full,q0015,0015,Lower Body,56
+HOG/full,q0016,0016,Whole Body,56
+HOG/full,q0017,0017,Outwear,71
+HOG/full,q0018,0018,Lower Body,12
+HOG/full,q0019,0019,Lower Body,44
+HOG/full,q0020,0020,Whole Body,122
+HOG/full,q0021,0021,Upper Body,8
+HOG/full,q0022,0022,Whole Body,25
+HOG/full,q0023,0023,Lower Body,3
+HOG/full,q0024,0024,Outwear,93
+HOG/full,q0025,0025,Outwear,195
+HOG/full,q0026,0026,Head,163
+HOG/full,q0027,0027,Feet,153
+HOG/full,q0028,0028,Upper Body,72
+HOG/full,q0029,0029,Upper Body,154
+HOG/full,q0030,0030,Whole Body,124
+HOG/full,q0031,0031,Feet,224
+HOG/full,q0032,0032,Lower Body,138
+HOG/full,q0033,0033,Lower Body,75
+HOG/full,q0034,0034,Outwear,34
+HOG/full,q0035,0035,Outwear,24
+HOG/full,q0036,0036,Lower Body,145
+HOG/full,q0037,0037,Lower Body,53
+HOG/full,q0038,0038,Outwear,27
+HOG/full,q0039,0039,Lower Body,91
+HOG/full,q0040,0040,Lower Body,82
+HOG/full,q0041,0041,Whole Body,38
+HOG/full,q0042,0042,Whole Body,45
+HOG/full,q0043,0043,Upper Body,97
+HOG/full,q0044,0044,Feet,223
+HOG/full,q0045,0045,Waist,11
+HOG/full,q0046,0046,Upper Body,75
+HOG/full,q0047,0047,Outwear,63
+HOG/full,q0048,0048,Outwear,126
+HOG/full,q0049,0049,Bags,198
+HOG/full,q0050,0050,Lower Body,29
+HOG/full,q0051,0051,Lower Body,82
+HOG/full,q0052,0052,Whole Body,13
+HOG/full,q0053,0053,Lower Body,77
+HOG/full,q0054,0054,Lower Body,14
+HOG/full,q0055,0055,Bags,217
+HOG/full,q0056,0056,Lower Body,2
+HOG/full,q0057,0057,Whole Body,102
+HOG/full,q0058,0058,Upper Body,38
+HOG/full,q0059,0059,Bags,164
+HOG/full,q0060,0060,Lower Body,10
+HOG/full,q0061,0061,Outwear,80
+HOG/full,q0062,0062,Upper Body,37
+HOG/full,q0063,0063,Lower Body,3
+HOG/full,q0064,0064,Hands,202
+HOG/full,q0065,0065,Whole Body,56
+HOG/full,q0066,0066,Upper Body,203
+HOG/full,q0067,0067,Lower Body,13
+HOG/full,q0068,0068,Upper Body,1
+HOG/full,q0069,0069,Upper Body,191
+HOG/full,q0070,0070,Upper Body,77
+HOG/full,q0071,0071,Outwear,18
+HOG/full,q0072,0072,Lower Body,148
+HOG/full,q0073,0073,Lower Body,167
+HOG/full,q0074,0074,Whole Body,53
+HOG/full,q0075,0075,Outwear,44
+HOG/full,q0076,0076,Bags,224
+HOG/full,q0077,0077,Upper Body,54
+HOG/full,q0078,0078,Bags,117
+HOG/full,q0079,0079,Whole Body,1
+HOG/full,q0080,0080,Whole Body,5
+HOG/full,q0081,0081,Whole Body,62
+HOG/full,q0082,0082,Bags,213
+HOG/full,q0083,0083,Upper Body,50
+HOG/full,q0084,0084,Upper Body,195
+HOG/full,q0085,0085,Whole Body,52
+HOG/full,q0086,0086,Bags,208
+HOG/full,q0087,0087,Upper Body,109
+HOG/full,q0088,0088,Upper Body,117
+HOG/full,q0089,0089,Outwear,116
+HOG/full,q0090,0090,Feet,98
+HOG/full,q0091,0091,Upper Body,9
+HOG/full,q0092,0092,Feet,155
+HOG/full,q0093,0093,Whole Body,116
+HOG/full,q0094,0094,Outwear,16
+HOG/full,q0095,0095,Bags,167
+HOG/full,q0096,0096,Whole Body,16
+HOG/full,q0097,0097,Outwear,81
+HOG/full,q0098,0098,Upper Body,44
+HOG/full,q0099,0099,Whole Body,34
+HOG/full,q0100,0100,Bags,217
+HOG/full,q0101,0101,Outwear,17
+HOG/full,q0102,0102,Whole Body,184
+HOG/full,q0103,0103,Whole Body,43
+HOG/full,q0104,0104,Lower Body,100
+HOG/full,q0105,0105,Bags,66
+HOG/full,q0106,0106,Upper Body,29
+HOG/full,q0107,0107,Lower Body,6
+HOG/full,q0108,0108,Hands,110
+HOG/full,q0109,0109,Upper Body,36
+HOG/full,q0110,0110,Outwear,77
+HOG/full,q0111,0111,Lower Body,28
+HOG/full,q0112,0112,Upper Body,37
+HOG/full,q0113,0113,Outwear,24
+HOG/full,q0114,0114,Bags,240
+HOG/full,q0115,0115,Outwear,49
+HOG/full,q0116,0116,Upper Body,40
+HOG/full,q0117,0117,Lower Body,28
+HOG/full,q0118,0118,Lower Body,26
+HOG/full,q0119,0119,Lower Body,72
+HOG/full,q0120,0120,Upper Body,82
+HOG/full,q0121,0121,Outwear,92
+HOG/full,q0122,0122,Head,216
+HOG/full,q0123,0123,Lower Body,26
+HOG/full,q0124,0124,Whole Body,1
+HOG/full,q0125,0125,Bags,38
+HOG/full,q0126,0126,Outwear,47
+HOG/full,q0127,0127,Outwear,56
+HOG/full,q0128,0128,Bags,134
+HOG/full,q0129,0129,Outwear,52
+HOG/full,q0130,0130,Whole Body,7
+HOG/full,q0131,0131,Upper Body,72
+HOG/full,q0132,0132,Outwear,135
+HOG/full,q0133,0133,Whole Body,5
+HOG/full,q0134,0134,Upper Body,130
+HOG/full,q0135,0135,Outwear,124
+HOG/full,q0136,0136,Outwear,140
+HOG/full,q0137,0137,Waist,5
+HOG/full,q0138,0138,Whole Body,36
+HOG/full,q0139,0139,Outwear,16
+HOG/full,q0140,0140,Whole Body,22
+HOG/full,q0141,0141,Upper Body,127
+HOG/full,q0142,0142,Bags,232
+HOG/full,q0143,0143,Upper Body,27
+HOG/full,q0144,0144,Outwear,149
+HOG/full,q0145,0145,Outwear,201
+HOG/full,q0146,0146,Lower Body,44
+HOG/full,q0147,0147,Bags,1
+HOG/full,q0148,0148,Lower Body,76
+HOG/full,q0149,0149,Bags,151
+HOG/full,q0150,0150,Whole Body,22
+HOG/full,q0151,0151,Lower Body,16
+HOG/full,q0152,0152,Outwear,63
+HOG/full,q0153,0153,Upper Body,139
+HOG/full,q0154,0154,Upper Body,169
+HOG/full,q0155,0155,Upper Body,126
+HOG/full,q0156,0156,Outwear,166
+HOG/full,q0157,0157,Lower Body,65
+HOG/full,q0158,0158,Outwear,16
+HOG/full,q0159,0159,Lower Body,4
+HOG/full,q0160,0160,Whole Body,43
+HOG/full,q0161,0161,Upper Body,197
+HOG/full,q0162,0162,Outwear,106
+HOG/full,q0163,0163,Lower Body,54
+HOG/full,q0164,0164,Outwear,132
+HOG/full,q0165,0165,Outwear,39
+HOG/full,q0166,0166,Whole Body,12
+HOG/full,q0167,0167,Outwear,150
+HOG/full,q0168,0168,Outwear,51
+HOG/full,q0169,0169,Upper Body,126
+HOG/full,q0170,0170,Bags,118
+HOG/full,q0171,0171,Lower Body,7
+HOG/full,q0172,0172,Bags,200
+HOG/full,q0173,0173,Whole Body,50
+HOG/full,q0174,0174,Lower Body,159
+HOG/full,q0175,0175,Outwear,157
+HOG/full,q0176,0176,Lower Body,192
+HOG/full,q0177,0177,Bags,229
+HOG/full,q0178,0178,Lower Body,137
+HOG/full,q0179,0179,Whole Body,111
+HOG/full,q0180,0180,Upper Body,180
+HOG/full,q0181,0181,Outwear,20
+HOG/full,q0182,0182,Head,198
+HOG/full,q0183,0183,Upper Body,168
+HOG/full,q0184,0184,Whole Body,86
+HOG/full,q0185,0185,Whole Body,1
+HOG/full,q0186,0186,Bags,211
+HOG/full,q0187,0187,Lower Body,6
+HOG/full,q0188,0188,Bags,214
+HOG/full,q0189,0189,Whole Body,69
+HOG/full,q0190,0190,Bags,226
+HOG/full,q0191,0191,Outwear,53
+HOG/full,q0192,0192,Bags,218
+HOG/full,q0193,0193,Neck,148
+HOG/full,q0194,0194,Lower Body,155
+HOG/full,q0195,0195,Whole Body,122
+HOG/full,q0196,0196,Whole Body,7
+HOG/full,q0197,0197,Whole Body,25
+HOG/full,q0198,0198,Whole Body,16
+HOG/full,q0199,0199,Bags,183
+HOG/full,q0200,0200,Outwear,44
+HOG/full,q0201,0201,Lower Body,51
+HOG/full,q0202,0202,Whole Body,46
+HOG/full,q0203,0203,Lower Body,169
+HOG/full,q0204,0204,Lower Body,86
+HOG/full,q0205,0205,Lower Body,118
+HOG/full,q0206,0206,Outwear,137
+HOG/full,q0207,0207,Whole Body,2
+HOG/full,q0208,0208,Whole Body,6
+HOG/full,q0209,0209,Outwear,98
+HOG/full,q0210,0210,Whole Body,4
+HOG/full,q0211,0211,Upper Body,162
+HOG/full,q0212,0212,Bags,217
+HOG/full,q0213,0213,Whole Body,59
+HOG/full,q0214,0214,Upper Body,197
+HOG/full,q0215,0215,Outwear,33
+HOG/full,q0216,0216,Whole Body,1
+HOG/full,q0217,0217,Whole Body,19
+HOG/full,q0218,0218,Lower Body,3
+HOG/full,q0219,0219,Lower Body,164
+HOG/full,q0220,0220,Lower Body,26
+HOG/full,q0221,0221,Upper Body,136
+HOG/full,q0222,0222,Head,232
+HOG/full,q0223,0223,Outwear,27
+HOG/full,q0224,0224,Outwear,10
+HOG/full,q0225,0225,Whole Body,44
+HOG/full,q0226,0226,Upper Body,211
+HOG/full,q0227,0227,Outwear,123
+HOG/full,q0228,0228,Whole Body,41
+HOG/full,q0229,0229,Whole Body,10
+HOG/full,q0230,0230,Lower Body,87
+HOG/full,q0231,0231,Upper Body,195
+HOG/full,q0232,0232,Lower Body,116
+HOG/full,q0233,0233,Upper Body,165
+HOG/full,q0234,0234,Outwear,132
+HOG/full,q0235,0235,Bags,186
+HOG/full,q0236,0236,Whole Body,20
+HOG/full,q0237,0237,Outwear,189
+HOG/full,q0238,0238,Lower Body,44
+HOG/full,q0239,0239,Bags,221
+MobileNetV3/full,q0000,0000,Outwear,55
+MobileNetV3/full,q0001,0001,Bags,228
+MobileNetV3/full,q0002,0002,Upper Body,24
+MobileNetV3/full,q0003,0003,Outwear,18
+MobileNetV3/full,q0004,0004,Lower Body,68
+MobileNetV3/full,q0005,0005,Whole Body,35
+MobileNetV3/full,q0006,0006,Bags,32
+MobileNetV3/full,q0007,0007,Whole Body,61
+MobileNetV3/full,q0008,0008,Bags,194
+MobileNetV3/full,q0009,0009,Lower Body,8
+MobileNetV3/full,q0010,0010,Upper Body,91
+MobileNetV3/full,q0011,0011,Bags,211
+MobileNetV3/full,q0012,0012,Lower Body,71
+MobileNetV3/full,q0013,0013,Outwear,36
+MobileNetV3/full,q0014,0014,Whole Body,1
+MobileNetV3/full,q0015,0015,Lower Body,9
+MobileNetV3/full,q0016,0016,Whole Body,3
+MobileNetV3/full,q0017,0017,Outwear,1
+MobileNetV3/full,q0018,0018,Lower Body,132
+MobileNetV3/full,q0019,0019,Lower Body,6
+MobileNetV3/full,q0020,0020,Whole Body,26
+MobileNetV3/full,q0021,0021,Upper Body,43
+MobileNetV3/full,q0022,0022,Whole Body,20
+MobileNetV3/full,q0023,0023,Lower Body,13
+MobileNetV3/full,q0024,0024,Outwear,1
+MobileNetV3/full,q0025,0025,Outwear,64
+MobileNetV3/full,q0026,0026,Head,74
+MobileNetV3/full,q0027,0027,Feet,128
+MobileNetV3/full,q0028,0028,Upper Body,34
+MobileNetV3/full,q0029,0029,Upper Body,83
+MobileNetV3/full,q0030,0030,Whole Body,1
+MobileNetV3/full,q0031,0031,Feet,56
+MobileNetV3/full,q0032,0032,Lower Body,117
+MobileNetV3/full,q0033,0033,Lower Body,3
+MobileNetV3/full,q0034,0034,Outwear,15
+MobileNetV3/full,q0035,0035,Outwear,3
+MobileNetV3/full,q0036,0036,Lower Body,64
+MobileNetV3/full,q0037,0037,Lower Body,24
+MobileNetV3/full,q0038,0038,Outwear,33
+MobileNetV3/full,q0039,0039,Lower Body,32
+MobileNetV3/full,q0040,0040,Lower Body,86
+MobileNetV3/full,q0041,0041,Whole Body,6
+MobileNetV3/full,q0042,0042,Whole Body,1
+MobileNetV3/full,q0043,0043,Upper Body,22
+MobileNetV3/full,q0044,0044,Feet,183
+MobileNetV3/full,q0045,0045,Waist,230
+MobileNetV3/full,q0046,0046,Upper Body,17
+MobileNetV3/full,q0047,0047,Outwear,1
+MobileNetV3/full,q0048,0048,Outwear,31
+MobileNetV3/full,q0049,0049,Bags,146
+MobileNetV3/full,q0050,0050,Lower Body,19
+MobileNetV3/full,q0051,0051,Lower Body,15
+MobileNetV3/full,q0052,0052,Whole Body,11
+MobileNetV3/full,q0053,0053,Lower Body,143
+MobileNetV3/full,q0054,0054,Lower Body,75
+MobileNetV3/full,q0055,0055,Bags,209
+MobileNetV3/full,q0056,0056,Lower Body,17
+MobileNetV3/full,q0057,0057,Whole Body,9
+MobileNetV3/full,q0058,0058,Upper Body,1
+MobileNetV3/full,q0059,0059,Bags,150
+MobileNetV3/full,q0060,0060,Lower Body,1
+MobileNetV3/full,q0061,0061,Outwear,7
+MobileNetV3/full,q0062,0062,Upper Body,23
+MobileNetV3/full,q0063,0063,Lower Body,7
+MobileNetV3/full,q0064,0064,Hands,94
+MobileNetV3/full,q0065,0065,Whole Body,2
+MobileNetV3/full,q0066,0066,Upper Body,2
+MobileNetV3/full,q0067,0067,Lower Body,10
+MobileNetV3/full,q0068,0068,Upper Body,141
+MobileNetV3/full,q0069,0069,Upper Body,30
+MobileNetV3/full,q0070,0070,Upper Body,95
+MobileNetV3/full,q0071,0071,Outwear,1
+MobileNetV3/full,q0072,0072,Lower Body,193
+MobileNetV3/full,q0073,0073,Lower Body,54
+MobileNetV3/full,q0074,0074,Whole Body,1
+MobileNetV3/full,q0075,0075,Outwear,2
+MobileNetV3/full,q0076,0076,Bags,199
+MobileNetV3/full,q0077,0077,Upper Body,95
+MobileNetV3/full,q0078,0078,Bags,112
+MobileNetV3/full,q0079,0079,Whole Body,1
+MobileNetV3/full,q0080,0080,Whole Body,4
+MobileNetV3/full,q0081,0081,Whole Body,47
+MobileNetV3/full,q0082,0082,Bags,220
+MobileNetV3/full,q0083,0083,Upper Body,11
+MobileNetV3/full,q0084,0084,Upper Body,22
+MobileNetV3/full,q0085,0085,Whole Body,2
+MobileNetV3/full,q0086,0086,Bags,134
+MobileNetV3/full,q0087,0087,Upper Body,61
+MobileNetV3/full,q0088,0088,Upper Body,10
+MobileNetV3/full,q0089,0089,Outwear,1
+MobileNetV3/full,q0090,0090,Feet,147
+MobileNetV3/full,q0091,0091,Upper Body,54
+MobileNetV3/full,q0092,0092,Feet,200
+MobileNetV3/full,q0093,0093,Whole Body,24
+MobileNetV3/full,q0094,0094,Outwear,6
+MobileNetV3/full,q0095,0095,Bags,98
+MobileNetV3/full,q0096,0096,Whole Body,8
+MobileNetV3/full,q0097,0097,Outwear,121
+MobileNetV3/full,q0098,0098,Upper Body,19
+MobileNetV3/full,q0099,0099,Whole Body,4
+MobileNetV3/full,q0100,0100,Bags,234
+MobileNetV3/full,q0101,0101,Outwear,16
+MobileNetV3/full,q0102,0102,Whole Body,116
+MobileNetV3/full,q0103,0103,Whole Body,1
+MobileNetV3/full,q0104,0104,Lower Body,61
+MobileNetV3/full,q0105,0105,Bags,67
+MobileNetV3/full,q0106,0106,Upper Body,1
+MobileNetV3/full,q0107,0107,Lower Body,2
+MobileNetV3/full,q0108,0108,Hands,11
+MobileNetV3/full,q0109,0109,Upper Body,5
+MobileNetV3/full,q0110,0110,Outwear,21
+MobileNetV3/full,q0111,0111,Lower Body,33
+MobileNetV3/full,q0112,0112,Upper Body,63
+MobileNetV3/full,q0113,0113,Outwear,3
+MobileNetV3/full,q0114,0114,Bags,219
+MobileNetV3/full,q0115,0115,Outwear,34
+MobileNetV3/full,q0116,0116,Upper Body,63
+MobileNetV3/full,q0117,0117,Lower Body,22
+MobileNetV3/full,q0118,0118,Lower Body,19
+MobileNetV3/full,q0119,0119,Lower Body,100
+MobileNetV3/full,q0120,0120,Upper Body,7
+MobileNetV3/full,q0121,0121,Outwear,23
+MobileNetV3/full,q0122,0122,Head,220
+MobileNetV3/full,q0123,0123,Lower Body,6
+MobileNetV3/full,q0124,0124,Whole Body,9
+MobileNetV3/full,q0125,0125,Bags,1
+MobileNetV3/full,q0126,0126,Outwear,3
+MobileNetV3/full,q0127,0127,Outwear,2
+MobileNetV3/full,q0128,0128,Bags,86
+MobileNetV3/full,q0129,0129,Outwear,8
+MobileNetV3/full,q0130,0130,Whole Body,72
+MobileNetV3/full,q0131,0131,Upper Body,60
+MobileNetV3/full,q0132,0132,Outwear,3
+MobileNetV3/full,q0133,0133,Whole Body,21
+MobileNetV3/full,q0134,0134,Upper Body,89
+MobileNetV3/full,q0135,0135,Outwear,2
+MobileNetV3/full,q0136,0136,Outwear,25
+MobileNetV3/full,q0137,0137,Waist,199
+MobileNetV3/full,q0138,0138,Whole Body,2
+MobileNetV3/full,q0139,0139,Outwear,2
+MobileNetV3/full,q0140,0140,Whole Body,8
+MobileNetV3/full,q0141,0141,Upper Body,33
+MobileNetV3/full,q0142,0142,Bags,206
+MobileNetV3/full,q0143,0143,Upper Body,12
+MobileNetV3/full,q0144,0144,Outwear,31
+MobileNetV3/full,q0145,0145,Outwear,2
+MobileNetV3/full,q0146,0146,Lower Body,5
+MobileNetV3/full,q0147,0147,Bags,113
+MobileNetV3/full,q0148,0148,Lower Body,3
+MobileNetV3/full,q0149,0149,Bags,164
+MobileNetV3/full,q0150,0150,Whole Body,2
+MobileNetV3/full,q0151,0151,Lower Body,8
+MobileNetV3/full,q0152,0152,Outwear,42
+MobileNetV3/full,q0153,0153,Upper Body,7
+MobileNetV3/full,q0154,0154,Upper Body,92
+MobileNetV3/full,q0155,0155,Upper Body,162
+MobileNetV3/full,q0156,0156,Outwear,9
+MobileNetV3/full,q0157,0157,Lower Body,4
+MobileNetV3/full,q0158,0158,Outwear,18
+MobileNetV3/full,q0159,0159,Lower Body,18
+MobileNetV3/full,q0160,0160,Whole Body,15
+MobileNetV3/full,q0161,0161,Upper Body,41
+MobileNetV3/full,q0162,0162,Outwear,6
+MobileNetV3/full,q0163,0163,Lower Body,76
+MobileNetV3/full,q0164,0164,Outwear,7
+MobileNetV3/full,q0165,0165,Outwear,1
+MobileNetV3/full,q0166,0166,Whole Body,46
+MobileNetV3/full,q0167,0167,Outwear,24
+MobileNetV3/full,q0168,0168,Outwear,1
+MobileNetV3/full,q0169,0169,Upper Body,25
+MobileNetV3/full,q0170,0170,Bags,177
+MobileNetV3/full,q0171,0171,Lower Body,9
+MobileNetV3/full,q0172,0172,Bags,222
+MobileNetV3/full,q0173,0173,Whole Body,60
+MobileNetV3/full,q0174,0174,Lower Body,2
+MobileNetV3/full,q0175,0175,Outwear,16
+MobileNetV3/full,q0176,0176,Lower Body,186
+MobileNetV3/full,q0177,0177,Bags,230
+MobileNetV3/full,q0178,0178,Lower Body,144
+MobileNetV3/full,q0179,0179,Whole Body,36
+MobileNetV3/full,q0180,0180,Upper Body,50
+MobileNetV3/full,q0181,0181,Outwear,37
+MobileNetV3/full,q0182,0182,Head,233
+MobileNetV3/full,q0183,0183,Upper Body,3
+MobileNetV3/full,q0184,0184,Whole Body,110
+MobileNetV3/full,q0185,0185,Whole Body,1
+MobileNetV3/full,q0186,0186,Bags,150
+MobileNetV3/full,q0187,0187,Lower Body,22
+MobileNetV3/full,q0188,0188,Bags,146
+MobileNetV3/full,q0189,0189,Whole Body,5
+MobileNetV3/full,q0190,0190,Bags,191
+MobileNetV3/full,q0191,0191,Outwear,2
+MobileNetV3/full,q0192,0192,Bags,100
+MobileNetV3/full,q0193,0193,Neck,144
+MobileNetV3/full,q0194,0194,Lower Body,86
+MobileNetV3/full,q0195,0195,Whole Body,53
+MobileNetV3/full,q0196,0196,Whole Body,19
+MobileNetV3/full,q0197,0197,Whole Body,67
+MobileNetV3/full,q0198,0198,Whole Body,1
+MobileNetV3/full,q0199,0199,Bags,17
+MobileNetV3/full,q0200,0200,Outwear,25
+MobileNetV3/full,q0201,0201,Lower Body,13
+MobileNetV3/full,q0202,0202,Whole Body,2
+MobileNetV3/full,q0203,0203,Lower Body,128
+MobileNetV3/full,q0204,0204,Lower Body,51
+MobileNetV3/full,q0205,0205,Lower Body,170
+MobileNetV3/full,q0206,0206,Outwear,15
+MobileNetV3/full,q0207,0207,Whole Body,96
+MobileNetV3/full,q0208,0208,Whole Body,23
+MobileNetV3/full,q0209,0209,Outwear,24
+MobileNetV3/full,q0210,0210,Whole Body,1
+MobileNetV3/full,q0211,0211,Upper Body,144
+MobileNetV3/full,q0212,0212,Bags,128
+MobileNetV3/full,q0213,0213,Whole Body,1
+MobileNetV3/full,q0214,0214,Upper Body,3
+MobileNetV3/full,q0215,0215,Outwear,82
+MobileNetV3/full,q0216,0216,Whole Body,35
+MobileNetV3/full,q0217,0217,Whole Body,58
+MobileNetV3/full,q0218,0218,Lower Body,172
+MobileNetV3/full,q0219,0219,Lower Body,140
+MobileNetV3/full,q0220,0220,Lower Body,3
+MobileNetV3/full,q0221,0221,Upper Body,95
+MobileNetV3/full,q0222,0222,Head,149
+MobileNetV3/full,q0223,0223,Outwear,87
+MobileNetV3/full,q0224,0224,Outwear,2
+MobileNetV3/full,q0225,0225,Whole Body,10
+MobileNetV3/full,q0226,0226,Upper Body,1
+MobileNetV3/full,q0227,0227,Outwear,39
+MobileNetV3/full,q0228,0228,Whole Body,2
+MobileNetV3/full,q0229,0229,Whole Body,1
+MobileNetV3/full,q0230,0230,Lower Body,23
+MobileNetV3/full,q0231,0231,Upper Body,18
+MobileNetV3/full,q0232,0232,Lower Body,6
+MobileNetV3/full,q0233,0233,Upper Body,27
+MobileNetV3/full,q0234,0234,Outwear,5
+MobileNetV3/full,q0235,0235,Bags,239
+MobileNetV3/full,q0236,0236,Whole Body,1
+MobileNetV3/full,q0237,0237,Outwear,20
+MobileNetV3/full,q0238,0238,Lower Body,12
+MobileNetV3/full,q0239,0239,Bags,219
+Fusion/full,q0000,0000,Outwear,21
+Fusion/full,q0001,0001,Bags,211
+Fusion/full,q0002,0002,Upper Body,14
+Fusion/full,q0003,0003,Outwear,23
+Fusion/full,q0004,0004,Lower Body,27
+Fusion/full,q0005,0005,Whole Body,31
+Fusion/full,q0006,0006,Bags,3
+Fusion/full,q0007,0007,Whole Body,9
+Fusion/full,q0008,0008,Bags,149
+Fusion/full,q0009,0009,Lower Body,5
+Fusion/full,q0010,0010,Upper Body,49
+Fusion/full,q0011,0011,Bags,173
+Fusion/full,q0012,0012,Lower Body,31
+Fusion/full,q0013,0013,Outwear,71
+Fusion/full,q0014,0014,Whole Body,4
+Fusion/full,q0015,0015,Lower Body,7
+Fusion/full,q0016,0016,Whole Body,1
+Fusion/full,q0017,0017,Outwear,1
+Fusion/full,q0018,0018,Lower Body,57
+Fusion/full,q0019,0019,Lower Body,2
+Fusion/full,q0020,0020,Whole Body,6
+Fusion/full,q0021,0021,Upper Body,13
+Fusion/full,q0022,0022,Whole Body,2
+Fusion/full,q0023,0023,Lower Body,37
+Fusion/full,q0024,0024,Outwear,1
+Fusion/full,q0025,0025,Outwear,107
+Fusion/full,q0026,0026,Head,49
+Fusion/full,q0027,0027,Feet,83
+Fusion/full,q0028,0028,Upper Body,20
+Fusion/full,q0029,0029,Upper Body,49
+Fusion/full,q0030,0030,Whole Body,1
+Fusion/full,q0031,0031,Feet,84
+Fusion/full,q0032,0032,Lower Body,92
+Fusion/full,q0033,0033,Lower Body,2
+Fusion/full,q0034,0034,Outwear,12
+Fusion/full,q0035,0035,Outwear,4
+Fusion/full,q0036,0036,Lower Body,55
+Fusion/full,q0037,0037,Lower Body,27
+Fusion/full,q0038,0038,Outwear,49
+Fusion/full,q0039,0039,Lower Body,25
+Fusion/full,q0040,0040,Lower Body,57
+Fusion/full,q0041,0041,Whole Body,3
+Fusion/full,q0042,0042,Whole Body,1
+Fusion/full,q0043,0043,Upper Body,14
+Fusion/full,q0044,0044,Feet,165
+Fusion/full,q0045,0045,Waist,210
+Fusion/full,q0046,0046,Upper Body,73
+Fusion/full,q0047,0047,Outwear,1
+Fusion/full,q0048,0048,Outwear,22
+Fusion/full,q0049,0049,Bags,123
+Fusion/full,q0050,0050,Lower Body,8
+Fusion/full,q0051,0051,Lower Body,9
+Fusion/full,q0052,0052,Whole Body,4
+Fusion/full,q0053,0053,Lower Body,59
+Fusion/full,q0054,0054,Lower Body,17
+Fusion/full,q0055,0055,Bags,179
+Fusion/full,q0056,0056,Lower Body,23
+Fusion/full,q0057,0057,Whole Body,22
+Fusion/full,q0058,0058,Upper Body,12
+Fusion/full,q0059,0059,Bags,118
+Fusion/full,q0060,0060,Lower Body,1
+Fusion/full,q0061,0061,Outwear,9
+Fusion/full,q0062,0062,Upper Body,4
+Fusion/full,q0063,0063,Lower Body,68
+Fusion/full,q0064,0064,Hands,86
+Fusion/full,q0065,0065,Whole Body,2
+Fusion/full,q0066,0066,Upper Body,91
+Fusion/full,q0067,0067,Lower Body,5
+Fusion/full,q0068,0068,Upper Body,1
+Fusion/full,q0069,0069,Upper Body,188
+Fusion/full,q0070,0070,Upper Body,35
+Fusion/full,q0071,0071,Outwear,1
+Fusion/full,q0072,0072,Lower Body,31
+Fusion/full,q0073,0073,Lower Body,32
+Fusion/full,q0074,0074,Whole Body,1
+Fusion/full,q0075,0075,Outwear,1
+Fusion/full,q0076,0076,Bags,171
+Fusion/full,q0077,0077,Upper Body,29
+Fusion/full,q0078,0078,Bags,63
+Fusion/full,q0079,0079,Whole Body,1
+Fusion/full,q0080,0080,Whole Body,10
+Fusion/full,q0081,0081,Whole Body,23
+Fusion/full,q0082,0082,Bags,187
+Fusion/full,q0083,0083,Upper Body,4
+Fusion/full,q0084,0084,Upper Body,65
+Fusion/full,q0085,0085,Whole Body,8
+Fusion/full,q0086,0086,Bags,167
+Fusion/full,q0087,0087,Upper Body,214
+Fusion/full,q0088,0088,Upper Body,5
+Fusion/full,q0089,0089,Outwear,1
+Fusion/full,q0090,0090,Feet,72
+Fusion/full,q0091,0091,Upper Body,23
+Fusion/full,q0092,0092,Feet,131
+Fusion/full,q0093,0093,Whole Body,171
+Fusion/full,q0094,0094,Outwear,2
+Fusion/full,q0095,0095,Bags,130
+Fusion/full,q0096,0096,Whole Body,8
+Fusion/full,q0097,0097,Outwear,169
+Fusion/full,q0098,0098,Upper Body,5
+Fusion/full,q0099,0099,Whole Body,3
+Fusion/full,q0100,0100,Bags,219
+Fusion/full,q0101,0101,Outwear,10
+Fusion/full,q0102,0102,Whole Body,77
+Fusion/full,q0103,0103,Whole Body,5
+Fusion/full,q0104,0104,Lower Body,37
+Fusion/full,q0105,0105,Bags,28
+Fusion/full,q0106,0106,Upper Body,1
+Fusion/full,q0107,0107,Lower Body,1
+Fusion/full,q0108,0108,Hands,19
+Fusion/full,q0109,0109,Upper Body,3
+Fusion/full,q0110,0110,Outwear,133
+Fusion/full,q0111,0111,Lower Body,13
+Fusion/full,q0112,0112,Upper Body,128
+Fusion/full,q0113,0113,Outwear,1
+Fusion/full,q0114,0114,Bags,203
+Fusion/full,q0115,0115,Outwear,19
+Fusion/full,q0116,0116,Upper Body,119
+Fusion/full,q0117,0117,Lower Body,12
+Fusion/full,q0118,0118,Lower Body,16
+Fusion/full,q0119,0119,Lower Body,78
+Fusion/full,q0120,0120,Upper Body,23
+Fusion/full,q0121,0121,Outwear,24
+Fusion/full,q0122,0122,Head,176
+Fusion/full,q0123,0123,Lower Body,1
+Fusion/full,q0124,0124,Whole Body,65
+Fusion/full,q0125,0125,Bags,3
+Fusion/full,q0126,0126,Outwear,6
+Fusion/full,q0127,0127,Outwear,3
+Fusion/full,q0128,0128,Bags,18
+Fusion/full,q0129,0129,Outwear,8
+Fusion/full,q0130,0130,Whole Body,14
+Fusion/full,q0131,0131,Upper Body,30
+Fusion/full,q0132,0132,Outwear,70
+Fusion/full,q0133,0133,Whole Body,144
+Fusion/full,q0134,0134,Upper Body,53
+Fusion/full,q0135,0135,Outwear,7
+Fusion/full,q0136,0136,Outwear,31
+Fusion/full,q0137,0137,Waist,68
+Fusion/full,q0138,0138,Whole Body,1
+Fusion/full,q0139,0139,Outwear,6
+Fusion/full,q0140,0140,Whole Body,4
+Fusion/full,q0141,0141,Upper Body,37
+Fusion/full,q0142,0142,Bags,204
+Fusion/full,q0143,0143,Upper Body,3
+Fusion/full,q0144,0144,Outwear,61
+Fusion/full,q0145,0145,Outwear,6
+Fusion/full,q0146,0146,Lower Body,10
+Fusion/full,q0147,0147,Bags,6
+Fusion/full,q0148,0148,Lower Body,1
+Fusion/full,q0149,0149,Bags,35
+Fusion/full,q0150,0150,Whole Body,1
+Fusion/full,q0151,0151,Lower Body,3
+Fusion/full,q0152,0152,Outwear,59
+Fusion/full,q0153,0153,Upper Body,73
+Fusion/full,q0154,0154,Upper Body,134
+Fusion/full,q0155,0155,Upper Body,122
+Fusion/full,q0156,0156,Outwear,27
+Fusion/full,q0157,0157,Lower Body,3
+Fusion/full,q0158,0158,Outwear,4
+Fusion/full,q0159,0159,Lower Body,3
+Fusion/full,q0160,0160,Whole Body,7
+Fusion/full,q0161,0161,Upper Body,19
+Fusion/full,q0162,0162,Outwear,2
+Fusion/full,q0163,0163,Lower Body,47
+Fusion/full,q0164,0164,Outwear,3
+Fusion/full,q0165,0165,Outwear,1
+Fusion/full,q0166,0166,Whole Body,25
+Fusion/full,q0167,0167,Outwear,48
+Fusion/full,q0168,0168,Outwear,1
+Fusion/full,q0169,0169,Upper Body,46
+Fusion/full,q0170,0170,Bags,117
+Fusion/full,q0171,0171,Lower Body,1
+Fusion/full,q0172,0172,Bags,192
+Fusion/full,q0173,0173,Whole Body,33
+Fusion/full,q0174,0174,Lower Body,6
+Fusion/full,q0175,0175,Outwear,104
+Fusion/full,q0176,0176,Lower Body,141
+Fusion/full,q0177,0177,Bags,216
+Fusion/full,q0178,0178,Lower Body,93
+Fusion/full,q0179,0179,Whole Body,29
+Fusion/full,q0180,0180,Upper Body,52
+Fusion/full,q0181,0181,Outwear,2
+Fusion/full,q0182,0182,Head,194
+Fusion/full,q0183,0183,Upper Body,9
+Fusion/full,q0184,0184,Whole Body,79
+Fusion/full,q0185,0185,Whole Body,22
+Fusion/full,q0186,0186,Bags,143
+Fusion/full,q0187,0187,Lower Body,74
+Fusion/full,q0188,0188,Bags,124
+Fusion/full,q0189,0189,Whole Body,4
+Fusion/full,q0190,0190,Bags,169
+Fusion/full,q0191,0191,Outwear,2
+Fusion/full,q0192,0192,Bags,127
+Fusion/full,q0193,0193,Neck,100
+Fusion/full,q0194,0194,Lower Body,57
+Fusion/full,q0195,0195,Whole Body,39
+Fusion/full,q0196,0196,Whole Body,11
+Fusion/full,q0197,0197,Whole Body,14
+Fusion/full,q0198,0198,Whole Body,1
+Fusion/full,q0199,0199,Bags,9
+Fusion/full,q0200,0200,Outwear,26
+Fusion/full,q0201,0201,Lower Body,5
+Fusion/full,q0202,0202,Whole Body,2
+Fusion/full,q0203,0203,Lower Body,92
+Fusion/full,q0204,0204,Lower Body,17
+Fusion/full,q0205,0205,Lower Body,121
+Fusion/full,q0206,0206,Outwear,144
+Fusion/full,q0207,0207,Whole Body,11
+Fusion/full,q0208,0208,Whole Body,1
+Fusion/full,q0209,0209,Outwear,14
+Fusion/full,q0210,0210,Whole Body,1
+Fusion/full,q0211,0211,Upper Body,97
+Fusion/full,q0212,0212,Bags,128
+Fusion/full,q0213,0213,Whole Body,1
+Fusion/full,q0214,0214,Upper Body,95
+Fusion/full,q0215,0215,Outwear,20
+Fusion/full,q0216,0216,Whole Body,5
+Fusion/full,q0217,0217,Whole Body,21
+Fusion/full,q0218,0218,Lower Body,49
+Fusion/full,q0219,0219,Lower Body,180
+Fusion/full,q0220,0220,Lower Body,1
+Fusion/full,q0221,0221,Upper Body,119
+Fusion/full,q0222,0222,Head,172
+Fusion/full,q0223,0223,Outwear,57
+Fusion/full,q0224,0224,Outwear,3
+Fusion/full,q0225,0225,Whole Body,3
+Fusion/full,q0226,0226,Upper Body,5
+Fusion/full,q0227,0227,Outwear,116
+Fusion/full,q0228,0228,Whole Body,1
+Fusion/full,q0229,0229,Whole Body,1
+Fusion/full,q0230,0230,Lower Body,18
+Fusion/full,q0231,0231,Upper Body,13
+Fusion/full,q0232,0232,Lower Body,6
+Fusion/full,q0233,0233,Upper Body,106
+Fusion/full,q0234,0234,Outwear,29
+Fusion/full,q0235,0235,Bags,229
+Fusion/full,q0236,0236,Whole Body,1
+Fusion/full,q0237,0237,Outwear,57
+Fusion/full,q0238,0238,Lower Body,6
+Fusion/full,q0239,0239,Bags,198
+HSV/center,q0000,0000,Outwear,85
+HSV/center,q0001,0001,Bags,20
+HSV/center,q0002,0002,Upper Body,7
+HSV/center,q0003,0003,Outwear,166
+HSV/center,q0004,0004,Lower Body,169
+HSV/center,q0005,0005,Whole Body,13
+HSV/center,q0006,0006,Bags,1
+HSV/center,q0007,0007,Whole Body,15
+HSV/center,q0008,0008,Bags,84
+HSV/center,q0009,0009,Lower Body,12
+HSV/center,q0010,0010,Upper Body,70
+HSV/center,q0011,0011,Bags,1
+HSV/center,q0012,0012,Lower Body,1
+HSV/center,q0013,0013,Outwear,168
+HSV/center,q0014,0014,Whole Body,207
+HSV/center,q0015,0015,Lower Body,1
+HSV/center,q0016,0016,Whole Body,3
+HSV/center,q0017,0017,Outwear,1
+HSV/center,q0018,0018,Lower Body,26
+HSV/center,q0019,0019,Lower Body,17
+HSV/center,q0020,0020,Whole Body,1
+HSV/center,q0021,0021,Upper Body,31
+HSV/center,q0022,0022,Whole Body,5
+HSV/center,q0023,0023,Lower Body,1
+HSV/center,q0024,0024,Outwear,3
+HSV/center,q0025,0025,Outwear,161
+HSV/center,q0026,0026,Head,54
+HSV/center,q0027,0027,Feet,37
+HSV/center,q0028,0028,Upper Body,1
+HSV/center,q0029,0029,Upper Body,24
+HSV/center,q0030,0030,Whole Body,1
+HSV/center,q0031,0031,Feet,18
+HSV/center,q0032,0032,Lower Body,108
+HSV/center,q0033,0033,Lower Body,33
+HSV/center,q0034,0034,Outwear,57
+HSV/center,q0035,0035,Outwear,11
+HSV/center,q0036,0036,Lower Body,119
+HSV/center,q0037,0037,Lower Body,159
+HSV/center,q0038,0038,Outwear,121
+HSV/center,q0039,0039,Lower Body,38
+HSV/center,q0040,0040,Lower Body,120
+HSV/center,q0041,0041,Whole Body,64
+HSV/center,q0042,0042,Whole Body,1
+HSV/center,q0043,0043,Upper Body,103
+HSV/center,q0044,0044,Feet,48
+HSV/center,q0045,0045,Waist,199
+HSV/center,q0046,0046,Upper Body,185
+HSV/center,q0047,0047,Outwear,4
+HSV/center,q0048,0048,Outwear,17
+HSV/center,q0049,0049,Bags,30
+HSV/center,q0050,0050,Lower Body,6
+HSV/center,q0051,0051,Lower Body,1
+HSV/center,q0052,0052,Whole Body,12
+HSV/center,q0053,0053,Lower Body,1
+HSV/center,q0054,0054,Lower Body,21
+HSV/center,q0055,0055,Bags,27
+HSV/center,q0056,0056,Lower Body,236
+HSV/center,q0057,0057,Whole Body,29
+HSV/center,q0058,0058,Upper Body,179
+HSV/center,q0059,0059,Bags,126
+HSV/center,q0060,0060,Lower Body,6
+HSV/center,q0061,0061,Outwear,1
+HSV/center,q0062,0062,Upper Body,1
+HSV/center,q0063,0063,Lower Body,219
+HSV/center,q0064,0064,Hands,44
+HSV/center,q0065,0065,Whole Body,1
+HSV/center,q0066,0066,Upper Body,55
+HSV/center,q0067,0067,Lower Body,1
+HSV/center,q0068,0068,Upper Body,1
+HSV/center,q0069,0069,Upper Body,240
+HSV/center,q0070,0070,Upper Body,10
+HSV/center,q0071,0071,Outwear,12
+HSV/center,q0072,0072,Lower Body,6
+HSV/center,q0073,0073,Lower Body,32
+HSV/center,q0074,0074,Whole Body,3
+HSV/center,q0075,0075,Outwear,1
+HSV/center,q0076,0076,Bags,43
+HSV/center,q0077,0077,Upper Body,14
+HSV/center,q0078,0078,Bags,26
+HSV/center,q0079,0079,Whole Body,165
+HSV/center,q0080,0080,Whole Body,38
+HSV/center,q0081,0081,Whole Body,1
+HSV/center,q0082,0082,Bags,36
+HSV/center,q0083,0083,Upper Body,1
+HSV/center,q0084,0084,Upper Body,13
+HSV/center,q0085,0085,Whole Body,7
+HSV/center,q0086,0086,Bags,156
+HSV/center,q0087,0087,Upper Body,231
+HSV/center,q0088,0088,Upper Body,2
+HSV/center,q0089,0089,Outwear,1
+HSV/center,q0090,0090,Feet,12
+HSV/center,q0091,0091,Upper Body,77
+HSV/center,q0092,0092,Feet,17
+HSV/center,q0093,0093,Whole Body,212
+HSV/center,q0094,0094,Outwear,66
+HSV/center,q0095,0095,Bags,162
+HSV/center,q0096,0096,Whole Body,14
+HSV/center,q0097,0097,Outwear,192
+HSV/center,q0098,0098,Upper Body,1
+HSV/center,q0099,0099,Whole Body,26
+HSV/center,q0100,0100,Bags,25
+HSV/center,q0101,0101,Outwear,31
+HSV/center,q0102,0102,Whole Body,14
+HSV/center,q0103,0103,Whole Body,19
+HSV/center,q0104,0104,Lower Body,5
+HSV/center,q0105,0105,Bags,68
+HSV/center,q0106,0106,Upper Body,2
+HSV/center,q0107,0107,Lower Body,177
+HSV/center,q0108,0108,Hands,93
+HSV/center,q0109,0109,Upper Body,6
+HSV/center,q0110,0110,Outwear,197
+HSV/center,q0111,0111,Lower Body,1
+HSV/center,q0112,0112,Upper Body,212
+HSV/center,q0113,0113,Outwear,4
+HSV/center,q0114,0114,Bags,9
+HSV/center,q0115,0115,Outwear,132
+HSV/center,q0116,0116,Upper Body,185
+HSV/center,q0117,0117,Lower Body,74
+HSV/center,q0118,0118,Lower Body,135
+HSV/center,q0119,0119,Lower Body,147
+HSV/center,q0120,0120,Upper Body,154
+HSV/center,q0121,0121,Outwear,111
+HSV/center,q0122,0122,Head,19
+HSV/center,q0123,0123,Lower Body,4
+HSV/center,q0124,0124,Whole Body,237
+HSV/center,q0125,0125,Bags,18
+HSV/center,q0126,0126,Outwear,33
+HSV/center,q0127,0127,Outwear,16
+HSV/center,q0128,0128,Bags,10
+HSV/center,q0129,0129,Outwear,19
+HSV/center,q0130,0130,Whole Body,16
+HSV/center,q0131,0131,Upper Body,93
+HSV/center,q0132,0132,Outwear,154
+HSV/center,q0133,0133,Whole Body,208
+HSV/center,q0134,0134,Upper Body,11
+HSV/center,q0135,0135,Outwear,150
+HSV/center,q0136,0136,Outwear,148
+HSV/center,q0137,0137,Waist,10
+HSV/center,q0138,0138,Whole Body,87
+HSV/center,q0139,0139,Outwear,15
+HSV/center,q0140,0140,Whole Body,4
+HSV/center,q0141,0141,Upper Body,55
+HSV/center,q0142,0142,Bags,78
+HSV/center,q0143,0143,Upper Body,54
+HSV/center,q0144,0144,Outwear,157
+HSV/center,q0145,0145,Outwear,1
+HSV/center,q0146,0146,Lower Body,139
+HSV/center,q0147,0147,Bags,172
+HSV/center,q0148,0148,Lower Body,14
+HSV/center,q0149,0149,Bags,9
+HSV/center,q0150,0150,Whole Body,4
+HSV/center,q0151,0151,Lower Body,11
+HSV/center,q0152,0152,Outwear,181
+HSV/center,q0153,0153,Upper Body,165
+HSV/center,q0154,0154,Upper Body,169
+HSV/center,q0155,0155,Upper Body,16
+HSV/center,q0156,0156,Outwear,172
+HSV/center,q0157,0157,Lower Body,32
+HSV/center,q0158,0158,Outwear,12
+HSV/center,q0159,0159,Lower Body,1
+HSV/center,q0160,0160,Whole Body,13
+HSV/center,q0161,0161,Upper Body,22
+HSV/center,q0162,0162,Outwear,5
+HSV/center,q0163,0163,Lower Body,23
+HSV/center,q0164,0164,Outwear,1
+HSV/center,q0165,0165,Outwear,17
+HSV/center,q0166,0166,Whole Body,52
+HSV/center,q0167,0167,Outwear,153
+HSV/center,q0168,0168,Outwear,1
+HSV/center,q0169,0169,Upper Body,147
+HSV/center,q0170,0170,Bags,151
+HSV/center,q0171,0171,Lower Body,1
+HSV/center,q0172,0172,Bags,152
+HSV/center,q0173,0173,Whole Body,74
+HSV/center,q0174,0174,Lower Body,17
+HSV/center,q0175,0175,Outwear,205
+HSV/center,q0176,0176,Lower Body,3
+HSV/center,q0177,0177,Bags,103
+HSV/center,q0178,0178,Lower Body,27
+HSV/center,q0179,0179,Whole Body,83
+HSV/center,q0180,0180,Upper Body,17
+HSV/center,q0181,0181,Outwear,5
+HSV/center,q0182,0182,Head,37
+HSV/center,q0183,0183,Upper Body,19
+HSV/center,q0184,0184,Whole Body,63
+HSV/center,q0185,0185,Whole Body,210
+HSV/center,q0186,0186,Bags,32
+HSV/center,q0187,0187,Lower Body,229
+HSV/center,q0188,0188,Bags,10
+HSV/center,q0189,0189,Whole Body,2
+HSV/center,q0190,0190,Bags,18
+HSV/center,q0191,0191,Outwear,3
+HSV/center,q0192,0192,Bags,66
+HSV/center,q0193,0193,Neck,10
+HSV/center,q0194,0194,Lower Body,5
+HSV/center,q0195,0195,Whole Body,72
+HSV/center,q0196,0196,Whole Body,139
+HSV/center,q0197,0197,Whole Body,22
+HSV/center,q0198,0198,Whole Body,14
+HSV/center,q0199,0199,Bags,6
+HSV/center,q0200,0200,Outwear,159
+HSV/center,q0201,0201,Lower Body,12
+HSV/center,q0202,0202,Whole Body,4
+HSV/center,q0203,0203,Lower Body,39
+HSV/center,q0204,0204,Lower Body,2
+HSV/center,q0205,0205,Lower Body,82
+HSV/center,q0206,0206,Outwear,232
+HSV/center,q0207,0207,Whole Body,10
+HSV/center,q0208,0208,Whole Body,3
+HSV/center,q0209,0209,Outwear,1
+HSV/center,q0210,0210,Whole Body,34
+HSV/center,q0211,0211,Upper Body,6
+HSV/center,q0212,0212,Bags,90
+HSV/center,q0213,0213,Whole Body,1
+HSV/center,q0214,0214,Upper Body,182
+HSV/center,q0215,0215,Outwear,1
+HSV/center,q0216,0216,Whole Body,1
+HSV/center,q0217,0217,Whole Body,25
+HSV/center,q0218,0218,Lower Body,4
+HSV/center,q0219,0219,Lower Body,191
+HSV/center,q0220,0220,Lower Body,1
+HSV/center,q0221,0221,Upper Body,172
+HSV/center,q0222,0222,Head,54
+HSV/center,q0223,0223,Outwear,96
+HSV/center,q0224,0224,Outwear,27
+HSV/center,q0225,0225,Whole Body,4
+HSV/center,q0226,0226,Upper Body,1
+HSV/center,q0227,0227,Outwear,36
+HSV/center,q0228,0228,Whole Body,9
+HSV/center,q0229,0229,Whole Body,16
+HSV/center,q0230,0230,Lower Body,6
+HSV/center,q0231,0231,Upper Body,16
+HSV/center,q0232,0232,Lower Body,17
+HSV/center,q0233,0233,Upper Body,194
+HSV/center,q0234,0234,Outwear,15
+HSV/center,q0235,0235,Bags,37
+HSV/center,q0236,0236,Whole Body,24
+HSV/center,q0237,0237,Outwear,155
+HSV/center,q0238,0238,Lower Body,108
+HSV/center,q0239,0239,Bags,87
+HOG/center,q0000,0000,Outwear,74
+HOG/center,q0001,0001,Bags,238
+HOG/center,q0002,0002,Upper Body,44
+HOG/center,q0003,0003,Outwear,91
+HOG/center,q0004,0004,Lower Body,47
+HOG/center,q0005,0005,Whole Body,95
+HOG/center,q0006,0006,Bags,116
+HOG/center,q0007,0007,Whole Body,41
+HOG/center,q0008,0008,Bags,194
+HOG/center,q0009,0009,Lower Body,5
+HOG/center,q0010,0010,Upper Body,111
+HOG/center,q0011,0011,Bags,223
+HOG/center,q0012,0012,Lower Body,78
+HOG/center,q0013,0013,Outwear,104
+HOG/center,q0014,0014,Whole Body,7
+HOG/center,q0015,0015,Lower Body,15
+HOG/center,q0016,0016,Whole Body,39
+HOG/center,q0017,0017,Outwear,5
+HOG/center,q0018,0018,Lower Body,1
+HOG/center,q0019,0019,Lower Body,8
+HOG/center,q0020,0020,Whole Body,114
+HOG/center,q0021,0021,Upper Body,33
+HOG/center,q0022,0022,Whole Body,13
+HOG/center,q0023,0023,Lower Body,2
+HOG/center,q0024,0024,Outwear,96
+HOG/center,q0025,0025,Outwear,186
+HOG/center,q0026,0026,Head,138
+HOG/center,q0027,0027,Feet,169
+HOG/center,q0028,0028,Upper Body,144
+HOG/center,q0029,0029,Upper Body,191
+HOG/center,q0030,0030,Whole Body,101
+HOG/center,q0031,0031,Feet,227
+HOG/center,q0032,0032,Lower Body,122
+HOG/center,q0033,0033,Lower Body,18
+HOG/center,q0034,0034,Outwear,33
+HOG/center,q0035,0035,Outwear,11
+HOG/center,q0036,0036,Lower Body,107
+HOG/center,q0037,0037,Lower Body,47
+HOG/center,q0038,0038,Outwear,80
+HOG/center,q0039,0039,Lower Body,88
+HOG/center,q0040,0040,Lower Body,75
+HOG/center,q0041,0041,Whole Body,31
+HOG/center,q0042,0042,Whole Body,91
+HOG/center,q0043,0043,Upper Body,74
+HOG/center,q0044,0044,Feet,239
+HOG/center,q0045,0045,Waist,26
+HOG/center,q0046,0046,Upper Body,115
+HOG/center,q0047,0047,Outwear,9
+HOG/center,q0048,0048,Outwear,161
+HOG/center,q0049,0049,Bags,217
+HOG/center,q0050,0050,Lower Body,15
+HOG/center,q0051,0051,Lower Body,11
+HOG/center,q0052,0052,Whole Body,3
+HOG/center,q0053,0053,Lower Body,14
+HOG/center,q0054,0054,Lower Body,16
+HOG/center,q0055,0055,Bags,217
+HOG/center,q0056,0056,Lower Body,15
+HOG/center,q0057,0057,Whole Body,134
+HOG/center,q0058,0058,Upper Body,21
+HOG/center,q0059,0059,Bags,149
+HOG/center,q0060,0060,Lower Body,23
+HOG/center,q0061,0061,Outwear,32
+HOG/center,q0062,0062,Upper Body,10
+HOG/center,q0063,0063,Lower Body,88
+HOG/center,q0064,0064,Hands,186
+HOG/center,q0065,0065,Whole Body,68
+HOG/center,q0066,0066,Upper Body,119
+HOG/center,q0067,0067,Lower Body,17
+HOG/center,q0068,0068,Upper Body,9
+HOG/center,q0069,0069,Upper Body,167
+HOG/center,q0070,0070,Upper Body,155
+HOG/center,q0071,0071,Outwear,7
+HOG/center,q0072,0072,Lower Body,149
+HOG/center,q0073,0073,Lower Body,168
+HOG/center,q0074,0074,Whole Body,8
+HOG/center,q0075,0075,Outwear,11
+HOG/center,q0076,0076,Bags,225
+HOG/center,q0077,0077,Upper Body,63
+HOG/center,q0078,0078,Bags,140
+HOG/center,q0079,0079,Whole Body,24
+HOG/center,q0080,0080,Whole Body,17
+HOG/center,q0081,0081,Whole Body,73
+HOG/center,q0082,0082,Bags,211
+HOG/center,q0083,0083,Upper Body,28
+HOG/center,q0084,0084,Upper Body,200
+HOG/center,q0085,0085,Whole Body,54
+HOG/center,q0086,0086,Bags,205
+HOG/center,q0087,0087,Upper Body,98
+HOG/center,q0088,0088,Upper Body,93
+HOG/center,q0089,0089,Outwear,6
+HOG/center,q0090,0090,Feet,181
+HOG/center,q0091,0091,Upper Body,15
+HOG/center,q0092,0092,Feet,145
+HOG/center,q0093,0093,Whole Body,131
+HOG/center,q0094,0094,Outwear,21
+HOG/center,q0095,0095,Bags,160
+HOG/center,q0096,0096,Whole Body,69
+HOG/center,q0097,0097,Outwear,89
+HOG/center,q0098,0098,Upper Body,9
+HOG/center,q0099,0099,Whole Body,15
+HOG/center,q0100,0100,Bags,228
+HOG/center,q0101,0101,Outwear,4
+HOG/center,q0102,0102,Whole Body,179
+HOG/center,q0103,0103,Whole Body,27
+HOG/center,q0104,0104,Lower Body,69
+HOG/center,q0105,0105,Bags,115
+HOG/center,q0106,0106,Upper Body,24
+HOG/center,q0107,0107,Lower Body,4
+HOG/center,q0108,0108,Hands,63
+HOG/center,q0109,0109,Upper Body,20
+HOG/center,q0110,0110,Outwear,124
+HOG/center,q0111,0111,Lower Body,12
+HOG/center,q0112,0112,Upper Body,91
+HOG/center,q0113,0113,Outwear,1
+HOG/center,q0114,0114,Bags,240
+HOG/center,q0115,0115,Outwear,26
+HOG/center,q0116,0116,Upper Body,68
+HOG/center,q0117,0117,Lower Body,21
+HOG/center,q0118,0118,Lower Body,26
+HOG/center,q0119,0119,Lower Body,113
+HOG/center,q0120,0120,Upper Body,87
+HOG/center,q0121,0121,Outwear,84
+HOG/center,q0122,0122,Head,219
+HOG/center,q0123,0123,Lower Body,30
+HOG/center,q0124,0124,Whole Body,6
+HOG/center,q0125,0125,Bags,119
+HOG/center,q0126,0126,Outwear,63
+HOG/center,q0127,0127,Outwear,22
+HOG/center,q0128,0128,Bags,167
+HOG/center,q0129,0129,Outwear,3
+HOG/center,q0130,0130,Whole Body,102
+HOG/center,q0131,0131,Upper Body,73
+HOG/center,q0132,0132,Outwear,145
+HOG/center,q0133,0133,Whole Body,50
+HOG/center,q0134,0134,Upper Body,122
+HOG/center,q0135,0135,Outwear,131
+HOG/center,q0136,0136,Outwear,68
+HOG/center,q0137,0137,Waist,31
+HOG/center,q0138,0138,Whole Body,46
+HOG/center,q0139,0139,Outwear,39
+HOG/center,q0140,0140,Whole Body,16
+HOG/center,q0141,0141,Upper Body,125
+HOG/center,q0142,0142,Bags,229
+HOG/center,q0143,0143,Upper Body,61
+HOG/center,q0144,0144,Outwear,147
+HOG/center,q0145,0145,Outwear,118
+HOG/center,q0146,0146,Lower Body,30
+HOG/center,q0147,0147,Bags,1
+HOG/center,q0148,0148,Lower Body,9
+HOG/center,q0149,0149,Bags,158
+HOG/center,q0150,0150,Whole Body,61
+HOG/center,q0151,0151,Lower Body,1
+HOG/center,q0152,0152,Outwear,101
+HOG/center,q0153,0153,Upper Body,34
+HOG/center,q0154,0154,Upper Body,168
+HOG/center,q0155,0155,Upper Body,107
+HOG/center,q0156,0156,Outwear,139
+HOG/center,q0157,0157,Lower Body,14
+HOG/center,q0158,0158,Outwear,10
+HOG/center,q0159,0159,Lower Body,17
+HOG/center,q0160,0160,Whole Body,12
+HOG/center,q0161,0161,Upper Body,189
+HOG/center,q0162,0162,Outwear,112
+HOG/center,q0163,0163,Lower Body,15
+HOG/center,q0164,0164,Outwear,30
+HOG/center,q0165,0165,Outwear,46
+HOG/center,q0166,0166,Whole Body,27
+HOG/center,q0167,0167,Outwear,149
+HOG/center,q0168,0168,Outwear,56
+HOG/center,q0169,0169,Upper Body,104
+HOG/center,q0170,0170,Bags,174
+HOG/center,q0171,0171,Lower Body,3
+HOG/center,q0172,0172,Bags,204
+HOG/center,q0173,0173,Whole Body,50
+HOG/center,q0174,0174,Lower Body,59
+HOG/center,q0175,0175,Outwear,123
+HOG/center,q0176,0176,Lower Body,205
+HOG/center,q0177,0177,Bags,225
+HOG/center,q0178,0178,Lower Body,149
+HOG/center,q0179,0179,Whole Body,99
+HOG/center,q0180,0180,Upper Body,166
+HOG/center,q0181,0181,Outwear,25
+HOG/center,q0182,0182,Head,219
+HOG/center,q0183,0183,Upper Body,145
+HOG/center,q0184,0184,Whole Body,32
+HOG/center,q0185,0185,Whole Body,1
+HOG/center,q0186,0186,Bags,215
+HOG/center,q0187,0187,Lower Body,7
+HOG/center,q0188,0188,Bags,206
+HOG/center,q0189,0189,Whole Body,44
+HOG/center,q0190,0190,Bags,227
+HOG/center,q0191,0191,Outwear,22
+HOG/center,q0192,0192,Bags,217
+HOG/center,q0193,0193,Neck,101
+HOG/center,q0194,0194,Lower Body,51
+HOG/center,q0195,0195,Whole Body,147
+HOG/center,q0196,0196,Whole Body,1
+HOG/center,q0197,0197,Whole Body,20
+HOG/center,q0198,0198,Whole Body,5
+HOG/center,q0199,0199,Bags,174
+HOG/center,q0200,0200,Outwear,61
+HOG/center,q0201,0201,Lower Body,2
+HOG/center,q0202,0202,Whole Body,36
+HOG/center,q0203,0203,Lower Body,168
+HOG/center,q0204,0204,Lower Body,78
+HOG/center,q0205,0205,Lower Body,146
+HOG/center,q0206,0206,Outwear,133
+HOG/center,q0207,0207,Whole Body,51
+HOG/center,q0208,0208,Whole Body,10
+HOG/center,q0209,0209,Outwear,1
+HOG/center,q0210,0210,Whole Body,1
+HOG/center,q0211,0211,Upper Body,136
+HOG/center,q0212,0212,Bags,218
+HOG/center,q0213,0213,Whole Body,67
+HOG/center,q0214,0214,Upper Body,198
+HOG/center,q0215,0215,Outwear,3
+HOG/center,q0216,0216,Whole Body,1
+HOG/center,q0217,0217,Whole Body,9
+HOG/center,q0218,0218,Lower Body,4
+HOG/center,q0219,0219,Lower Body,183
+HOG/center,q0220,0220,Lower Body,6
+HOG/center,q0221,0221,Upper Body,138
+HOG/center,q0222,0222,Head,230
+HOG/center,q0223,0223,Outwear,61
+HOG/center,q0224,0224,Outwear,44
+HOG/center,q0225,0225,Whole Body,28
+HOG/center,q0226,0226,Upper Body,159
+HOG/center,q0227,0227,Outwear,159
+HOG/center,q0228,0228,Whole Body,62
+HOG/center,q0229,0229,Whole Body,4
+HOG/center,q0230,0230,Lower Body,98
+HOG/center,q0231,0231,Upper Body,168
+HOG/center,q0232,0232,Lower Body,24
+HOG/center,q0233,0233,Upper Body,165
+HOG/center,q0234,0234,Outwear,163
+HOG/center,q0235,0235,Bags,201
+HOG/center,q0236,0236,Whole Body,6
+HOG/center,q0237,0237,Outwear,192
+HOG/center,q0238,0238,Lower Body,32
+HOG/center,q0239,0239,Bags,226
+MobileNetV3/center,q0000,0000,Outwear,51
+MobileNetV3/center,q0001,0001,Bags,225
+MobileNetV3/center,q0002,0002,Upper Body,12
+MobileNetV3/center,q0003,0003,Outwear,18
+MobileNetV3/center,q0004,0004,Lower Body,66
+MobileNetV3/center,q0005,0005,Whole Body,24
+MobileNetV3/center,q0006,0006,Bags,11
+MobileNetV3/center,q0007,0007,Whole Body,5
+MobileNetV3/center,q0008,0008,Bags,157
+MobileNetV3/center,q0009,0009,Lower Body,4
+MobileNetV3/center,q0010,0010,Upper Body,118
+MobileNetV3/center,q0011,0011,Bags,192
+MobileNetV3/center,q0012,0012,Lower Body,89
+MobileNetV3/center,q0013,0013,Outwear,23
+MobileNetV3/center,q0014,0014,Whole Body,1
+MobileNetV3/center,q0015,0015,Lower Body,9
+MobileNetV3/center,q0016,0016,Whole Body,4
+MobileNetV3/center,q0017,0017,Outwear,1
+MobileNetV3/center,q0018,0018,Lower Body,162
+MobileNetV3/center,q0019,0019,Lower Body,5
+MobileNetV3/center,q0020,0020,Whole Body,6
+MobileNetV3/center,q0021,0021,Upper Body,45
+MobileNetV3/center,q0022,0022,Whole Body,50
+MobileNetV3/center,q0023,0023,Lower Body,41
+MobileNetV3/center,q0024,0024,Outwear,2
+MobileNetV3/center,q0025,0025,Outwear,13
+MobileNetV3/center,q0026,0026,Head,47
+MobileNetV3/center,q0027,0027,Feet,106
+MobileNetV3/center,q0028,0028,Upper Body,22
+MobileNetV3/center,q0029,0029,Upper Body,76
+MobileNetV3/center,q0030,0030,Whole Body,1
+MobileNetV3/center,q0031,0031,Feet,110
+MobileNetV3/center,q0032,0032,Lower Body,100
+MobileNetV3/center,q0033,0033,Lower Body,1
+MobileNetV3/center,q0034,0034,Outwear,14
+MobileNetV3/center,q0035,0035,Outwear,1
+MobileNetV3/center,q0036,0036,Lower Body,63
+MobileNetV3/center,q0037,0037,Lower Body,8
+MobileNetV3/center,q0038,0038,Outwear,29
+MobileNetV3/center,q0039,0039,Lower Body,29
+MobileNetV3/center,q0040,0040,Lower Body,99
+MobileNetV3/center,q0041,0041,Whole Body,4
+MobileNetV3/center,q0042,0042,Whole Body,1
+MobileNetV3/center,q0043,0043,Upper Body,37
+MobileNetV3/center,q0044,0044,Feet,218
+MobileNetV3/center,q0045,0045,Waist,221
+MobileNetV3/center,q0046,0046,Upper Body,16
+MobileNetV3/center,q0047,0047,Outwear,1
+MobileNetV3/center,q0048,0048,Outwear,28
+MobileNetV3/center,q0049,0049,Bags,172
+MobileNetV3/center,q0050,0050,Lower Body,6
+MobileNetV3/center,q0051,0051,Lower Body,4
+MobileNetV3/center,q0052,0052,Whole Body,7
+MobileNetV3/center,q0053,0053,Lower Body,137
+MobileNetV3/center,q0054,0054,Lower Body,52
+MobileNetV3/center,q0055,0055,Bags,190
+MobileNetV3/center,q0056,0056,Lower Body,16
+MobileNetV3/center,q0057,0057,Whole Body,9
+MobileNetV3/center,q0058,0058,Upper Body,1
+MobileNetV3/center,q0059,0059,Bags,126
+MobileNetV3/center,q0060,0060,Lower Body,1
+MobileNetV3/center,q0061,0061,Outwear,1
+MobileNetV3/center,q0062,0062,Upper Body,3
+MobileNetV3/center,q0063,0063,Lower Body,14
+MobileNetV3/center,q0064,0064,Hands,61
+MobileNetV3/center,q0065,0065,Whole Body,8
+MobileNetV3/center,q0066,0066,Upper Body,1
+MobileNetV3/center,q0067,0067,Lower Body,14
+MobileNetV3/center,q0068,0068,Upper Body,165
+MobileNetV3/center,q0069,0069,Upper Body,18
+MobileNetV3/center,q0070,0070,Upper Body,96
+MobileNetV3/center,q0071,0071,Outwear,1
+MobileNetV3/center,q0072,0072,Lower Body,154
+MobileNetV3/center,q0073,0073,Lower Body,42
+MobileNetV3/center,q0074,0074,Whole Body,1
+MobileNetV3/center,q0075,0075,Outwear,1
+MobileNetV3/center,q0076,0076,Bags,190
+MobileNetV3/center,q0077,0077,Upper Body,29
+MobileNetV3/center,q0078,0078,Bags,77
+MobileNetV3/center,q0079,0079,Whole Body,4
+MobileNetV3/center,q0080,0080,Whole Body,7
+MobileNetV3/center,q0081,0081,Whole Body,76
+MobileNetV3/center,q0082,0082,Bags,191
+MobileNetV3/center,q0083,0083,Upper Body,1
+MobileNetV3/center,q0084,0084,Upper Body,8
+MobileNetV3/center,q0085,0085,Whole Body,4
+MobileNetV3/center,q0086,0086,Bags,127
+MobileNetV3/center,q0087,0087,Upper Body,13
+MobileNetV3/center,q0088,0088,Upper Body,8
+MobileNetV3/center,q0089,0089,Outwear,1
+MobileNetV3/center,q0090,0090,Feet,57
+MobileNetV3/center,q0091,0091,Upper Body,81
+MobileNetV3/center,q0092,0092,Feet,193
+MobileNetV3/center,q0093,0093,Whole Body,27
+MobileNetV3/center,q0094,0094,Outwear,1
+MobileNetV3/center,q0095,0095,Bags,68
+MobileNetV3/center,q0096,0096,Whole Body,2
+MobileNetV3/center,q0097,0097,Outwear,79
+MobileNetV3/center,q0098,0098,Upper Body,43
+MobileNetV3/center,q0099,0099,Whole Body,16
+MobileNetV3/center,q0100,0100,Bags,230
+MobileNetV3/center,q0101,0101,Outwear,12
+MobileNetV3/center,q0102,0102,Whole Body,99
+MobileNetV3/center,q0103,0103,Whole Body,2
+MobileNetV3/center,q0104,0104,Lower Body,60
+MobileNetV3/center,q0105,0105,Bags,22
+MobileNetV3/center,q0106,0106,Upper Body,1
+MobileNetV3/center,q0107,0107,Lower Body,3
+MobileNetV3/center,q0108,0108,Hands,20
+MobileNetV3/center,q0109,0109,Upper Body,3
+MobileNetV3/center,q0110,0110,Outwear,48
+MobileNetV3/center,q0111,0111,Lower Body,4
+MobileNetV3/center,q0112,0112,Upper Body,5
+MobileNetV3/center,q0113,0113,Outwear,6
+MobileNetV3/center,q0114,0114,Bags,200
+MobileNetV3/center,q0115,0115,Outwear,37
+MobileNetV3/center,q0116,0116,Upper Body,21
+MobileNetV3/center,q0117,0117,Lower Body,49
+MobileNetV3/center,q0118,0118,Lower Body,22
+MobileNetV3/center,q0119,0119,Lower Body,110
+MobileNetV3/center,q0120,0120,Upper Body,1
+MobileNetV3/center,q0121,0121,Outwear,38
+MobileNetV3/center,q0122,0122,Head,234
+MobileNetV3/center,q0123,0123,Lower Body,13
+MobileNetV3/center,q0124,0124,Whole Body,15
+MobileNetV3/center,q0125,0125,Bags,1
+MobileNetV3/center,q0126,0126,Outwear,15
+MobileNetV3/center,q0127,0127,Outwear,2
+MobileNetV3/center,q0128,0128,Bags,3
+MobileNetV3/center,q0129,0129,Outwear,30
+MobileNetV3/center,q0130,0130,Whole Body,93
+MobileNetV3/center,q0131,0131,Upper Body,57
+MobileNetV3/center,q0132,0132,Outwear,4
+MobileNetV3/center,q0133,0133,Whole Body,23
+MobileNetV3/center,q0134,0134,Upper Body,121
+MobileNetV3/center,q0135,0135,Outwear,1
+MobileNetV3/center,q0136,0136,Outwear,17
+MobileNetV3/center,q0137,0137,Waist,138
+MobileNetV3/center,q0138,0138,Whole Body,2
+MobileNetV3/center,q0139,0139,Outwear,3
+MobileNetV3/center,q0140,0140,Whole Body,2
+MobileNetV3/center,q0141,0141,Upper Body,39
+MobileNetV3/center,q0142,0142,Bags,177
+MobileNetV3/center,q0143,0143,Upper Body,9
+MobileNetV3/center,q0144,0144,Outwear,41
+MobileNetV3/center,q0145,0145,Outwear,1
+MobileNetV3/center,q0146,0146,Lower Body,5
+MobileNetV3/center,q0147,0147,Bags,189
+MobileNetV3/center,q0148,0148,Lower Body,3
+MobileNetV3/center,q0149,0149,Bags,172
+MobileNetV3/center,q0150,0150,Whole Body,1
+MobileNetV3/center,q0151,0151,Lower Body,4
+MobileNetV3/center,q0152,0152,Outwear,42
+MobileNetV3/center,q0153,0153,Upper Body,1
+MobileNetV3/center,q0154,0154,Upper Body,68
+MobileNetV3/center,q0155,0155,Upper Body,58
+MobileNetV3/center,q0156,0156,Outwear,12
+MobileNetV3/center,q0157,0157,Lower Body,2
+MobileNetV3/center,q0158,0158,Outwear,3
+MobileNetV3/center,q0159,0159,Lower Body,15
+MobileNetV3/center,q0160,0160,Whole Body,2
+MobileNetV3/center,q0161,0161,Upper Body,50
+MobileNetV3/center,q0162,0162,Outwear,1
+MobileNetV3/center,q0163,0163,Lower Body,59
+MobileNetV3/center,q0164,0164,Outwear,2
+MobileNetV3/center,q0165,0165,Outwear,1
+MobileNetV3/center,q0166,0166,Whole Body,17
+MobileNetV3/center,q0167,0167,Outwear,28
+MobileNetV3/center,q0168,0168,Outwear,1
+MobileNetV3/center,q0169,0169,Upper Body,15
+MobileNetV3/center,q0170,0170,Bags,203
+MobileNetV3/center,q0171,0171,Lower Body,1
+MobileNetV3/center,q0172,0172,Bags,219
+MobileNetV3/center,q0173,0173,Whole Body,14
+MobileNetV3/center,q0174,0174,Lower Body,2
+MobileNetV3/center,q0175,0175,Outwear,25
+MobileNetV3/center,q0176,0176,Lower Body,148
+MobileNetV3/center,q0177,0177,Bags,220
+MobileNetV3/center,q0178,0178,Lower Body,158
+MobileNetV3/center,q0179,0179,Whole Body,29
+MobileNetV3/center,q0180,0180,Upper Body,37
+MobileNetV3/center,q0181,0181,Outwear,33
+MobileNetV3/center,q0182,0182,Head,184
+MobileNetV3/center,q0183,0183,Upper Body,1
+MobileNetV3/center,q0184,0184,Whole Body,93
+MobileNetV3/center,q0185,0185,Whole Body,1
+MobileNetV3/center,q0186,0186,Bags,95
+MobileNetV3/center,q0187,0187,Lower Body,23
+MobileNetV3/center,q0188,0188,Bags,183
+MobileNetV3/center,q0189,0189,Whole Body,5
+MobileNetV3/center,q0190,0190,Bags,197
+MobileNetV3/center,q0191,0191,Outwear,1
+MobileNetV3/center,q0192,0192,Bags,103
+MobileNetV3/center,q0193,0193,Neck,83
+MobileNetV3/center,q0194,0194,Lower Body,55
+MobileNetV3/center,q0195,0195,Whole Body,37
+MobileNetV3/center,q0196,0196,Whole Body,7
+MobileNetV3/center,q0197,0197,Whole Body,58
+MobileNetV3/center,q0198,0198,Whole Body,1
+MobileNetV3/center,q0199,0199,Bags,1
+MobileNetV3/center,q0200,0200,Outwear,37
+MobileNetV3/center,q0201,0201,Lower Body,4
+MobileNetV3/center,q0202,0202,Whole Body,1
+MobileNetV3/center,q0203,0203,Lower Body,153
+MobileNetV3/center,q0204,0204,Lower Body,34
+MobileNetV3/center,q0205,0205,Lower Body,150
+MobileNetV3/center,q0206,0206,Outwear,15
+MobileNetV3/center,q0207,0207,Whole Body,79
+MobileNetV3/center,q0208,0208,Whole Body,3
+MobileNetV3/center,q0209,0209,Outwear,4
+MobileNetV3/center,q0210,0210,Whole Body,1
+MobileNetV3/center,q0211,0211,Upper Body,147
+MobileNetV3/center,q0212,0212,Bags,129
+MobileNetV3/center,q0213,0213,Whole Body,1
+MobileNetV3/center,q0214,0214,Upper Body,1
+MobileNetV3/center,q0215,0215,Outwear,23
+MobileNetV3/center,q0216,0216,Whole Body,33
+MobileNetV3/center,q0217,0217,Whole Body,97
+MobileNetV3/center,q0218,0218,Lower Body,154
+MobileNetV3/center,q0219,0219,Lower Body,113
+MobileNetV3/center,q0220,0220,Lower Body,2
+MobileNetV3/center,q0221,0221,Upper Body,49
+MobileNetV3/center,q0222,0222,Head,175
+MobileNetV3/center,q0223,0223,Outwear,24
+MobileNetV3/center,q0224,0224,Outwear,1
+MobileNetV3/center,q0225,0225,Whole Body,3
+MobileNetV3/center,q0226,0226,Upper Body,1
+MobileNetV3/center,q0227,0227,Outwear,8
+MobileNetV3/center,q0228,0228,Whole Body,1
+MobileNetV3/center,q0229,0229,Whole Body,1
+MobileNetV3/center,q0230,0230,Lower Body,17
+MobileNetV3/center,q0231,0231,Upper Body,10
+MobileNetV3/center,q0232,0232,Lower Body,5
+MobileNetV3/center,q0233,0233,Upper Body,12
+MobileNetV3/center,q0234,0234,Outwear,23
+MobileNetV3/center,q0235,0235,Bags,239
+MobileNetV3/center,q0236,0236,Whole Body,1
+MobileNetV3/center,q0237,0237,Outwear,23
+MobileNetV3/center,q0238,0238,Lower Body,10
+MobileNetV3/center,q0239,0239,Bags,211
+Fusion/center,q0000,0000,Outwear,27
+Fusion/center,q0001,0001,Bags,209
+Fusion/center,q0002,0002,Upper Body,1
+Fusion/center,q0003,0003,Outwear,27
+Fusion/center,q0004,0004,Lower Body,66
+Fusion/center,q0005,0005,Whole Body,11
+Fusion/center,q0006,0006,Bags,2
+Fusion/center,q0007,0007,Whole Body,6
+Fusion/center,q0008,0008,Bags,127
+Fusion/center,q0009,0009,Lower Body,3
+Fusion/center,q0010,0010,Upper Body,74
+Fusion/center,q0011,0011,Bags,161
+Fusion/center,q0012,0012,Lower Body,39
+Fusion/center,q0013,0013,Outwear,37
+Fusion/center,q0014,0014,Whole Body,9
+Fusion/center,q0015,0015,Lower Body,4
+Fusion/center,q0016,0016,Whole Body,1
+Fusion/center,q0017,0017,Outwear,1
+Fusion/center,q0018,0018,Lower Body,53
+Fusion/center,q0019,0019,Lower Body,2
+Fusion/center,q0020,0020,Whole Body,2
+Fusion/center,q0021,0021,Upper Body,13
+Fusion/center,q0022,0022,Whole Body,2
+Fusion/center,q0023,0023,Lower Body,1
+Fusion/center,q0024,0024,Outwear,1
+Fusion/center,q0025,0025,Outwear,48
+Fusion/center,q0026,0026,Head,32
+Fusion/center,q0027,0027,Feet,87
+Fusion/center,q0028,0028,Upper Body,26
+Fusion/center,q0029,0029,Upper Body,61
+Fusion/center,q0030,0030,Whole Body,1
+Fusion/center,q0031,0031,Feet,121
+Fusion/center,q0032,0032,Lower Body,74
+Fusion/center,q0033,0033,Lower Body,1
+Fusion/center,q0034,0034,Outwear,6
+Fusion/center,q0035,0035,Outwear,1
+Fusion/center,q0036,0036,Lower Body,49
+Fusion/center,q0037,0037,Lower Body,13
+Fusion/center,q0038,0038,Outwear,29
+Fusion/center,q0039,0039,Lower Body,21
+Fusion/center,q0040,0040,Lower Body,65
+Fusion/center,q0041,0041,Whole Body,3
+Fusion/center,q0042,0042,Whole Body,1
+Fusion/center,q0043,0043,Upper Body,20
+Fusion/center,q0044,0044,Feet,188
+Fusion/center,q0045,0045,Waist,207
+Fusion/center,q0046,0046,Upper Body,87
+Fusion/center,q0047,0047,Outwear,1
+Fusion/center,q0048,0048,Outwear,22
+Fusion/center,q0049,0049,Bags,153
+Fusion/center,q0050,0050,Lower Body,1
+Fusion/center,q0051,0051,Lower Body,1
+Fusion/center,q0052,0052,Whole Body,2
+Fusion/center,q0053,0053,Lower Body,5
+Fusion/center,q0054,0054,Lower Body,12
+Fusion/center,q0055,0055,Bags,165
+Fusion/center,q0056,0056,Lower Body,56
+Fusion/center,q0057,0057,Whole Body,18
+Fusion/center,q0058,0058,Upper Body,8
+Fusion/center,q0059,0059,Bags,99
+Fusion/center,q0060,0060,Lower Body,1
+Fusion/center,q0061,0061,Outwear,1
+Fusion/center,q0062,0062,Upper Body,1
+Fusion/center,q0063,0063,Lower Body,70
+Fusion/center,q0064,0064,Hands,51
+Fusion/center,q0065,0065,Whole Body,2
+Fusion/center,q0066,0066,Upper Body,1
+Fusion/center,q0067,0067,Lower Body,3
+Fusion/center,q0068,0068,Upper Body,2
+Fusion/center,q0069,0069,Upper Body,171
+Fusion/center,q0070,0070,Upper Body,59
+Fusion/center,q0071,0071,Outwear,1
+Fusion/center,q0072,0072,Lower Body,21
+Fusion/center,q0073,0073,Lower Body,32
+Fusion/center,q0074,0074,Whole Body,1
+Fusion/center,q0075,0075,Outwear,1
+Fusion/center,q0076,0076,Bags,169
+Fusion/center,q0077,0077,Upper Body,12
+Fusion/center,q0078,0078,Bags,38
+Fusion/center,q0079,0079,Whole Body,7
+Fusion/center,q0080,0080,Whole Body,11
+Fusion/center,q0081,0081,Whole Body,37
+Fusion/center,q0082,0082,Bags,160
+Fusion/center,q0083,0083,Upper Body,1
+Fusion/center,q0084,0084,Upper Body,21
+Fusion/center,q0085,0085,Whole Body,2
+Fusion/center,q0086,0086,Bags,151
+Fusion/center,q0087,0087,Upper Body,204
+Fusion/center,q0088,0088,Upper Body,2
+Fusion/center,q0089,0089,Outwear,1
+Fusion/center,q0090,0090,Feet,64
+Fusion/center,q0091,0091,Upper Body,37
+Fusion/center,q0092,0092,Feet,118
+Fusion/center,q0093,0093,Whole Body,154
+Fusion/center,q0094,0094,Outwear,1
+Fusion/center,q0095,0095,Bags,108
+Fusion/center,q0096,0096,Whole Body,6
+Fusion/center,q0097,0097,Outwear,141
+Fusion/center,q0098,0098,Upper Body,3
+Fusion/center,q0099,0099,Whole Body,7
+Fusion/center,q0100,0100,Bags,224
+Fusion/center,q0101,0101,Outwear,7
+Fusion/center,q0102,0102,Whole Body,47
+Fusion/center,q0103,0103,Whole Body,3
+Fusion/center,q0104,0104,Lower Body,27
+Fusion/center,q0105,0105,Bags,18
+Fusion/center,q0106,0106,Upper Body,1
+Fusion/center,q0107,0107,Lower Body,3
+Fusion/center,q0108,0108,Hands,17
+Fusion/center,q0109,0109,Upper Body,1
+Fusion/center,q0110,0110,Outwear,143
+Fusion/center,q0111,0111,Lower Body,1
+Fusion/center,q0112,0112,Upper Body,71
+Fusion/center,q0113,0113,Outwear,1
+Fusion/center,q0114,0114,Bags,194
+Fusion/center,q0115,0115,Outwear,22
+Fusion/center,q0116,0116,Upper Body,96
+Fusion/center,q0117,0117,Lower Body,19
+Fusion/center,q0118,0118,Lower Body,18
+Fusion/center,q0119,0119,Lower Body,82
+Fusion/center,q0120,0120,Upper Body,4
+Fusion/center,q0121,0121,Outwear,35
+Fusion/center,q0122,0122,Head,195
+Fusion/center,q0123,0123,Lower Body,2
+Fusion/center,q0124,0124,Whole Body,69
+Fusion/center,q0125,0125,Bags,3
+Fusion/center,q0126,0126,Outwear,8
+Fusion/center,q0127,0127,Outwear,2
+Fusion/center,q0128,0128,Bags,7
+Fusion/center,q0129,0129,Outwear,6
+Fusion/center,q0130,0130,Whole Body,18
+Fusion/center,q0131,0131,Upper Body,25
+Fusion/center,q0132,0132,Outwear,21
+Fusion/center,q0133,0133,Whole Body,135
+Fusion/center,q0134,0134,Upper Body,76
+Fusion/center,q0135,0135,Outwear,4
+Fusion/center,q0136,0136,Outwear,7
+Fusion/center,q0137,0137,Waist,40
+Fusion/center,q0138,0138,Whole Body,1
+Fusion/center,q0139,0139,Outwear,7
+Fusion/center,q0140,0140,Whole Body,1
+Fusion/center,q0141,0141,Upper Body,42
+Fusion/center,q0142,0142,Bags,176
+Fusion/center,q0143,0143,Upper Body,3
+Fusion/center,q0144,0144,Outwear,70
+Fusion/center,q0145,0145,Outwear,1
+Fusion/center,q0146,0146,Lower Body,3
+Fusion/center,q0147,0147,Bags,118
+Fusion/center,q0148,0148,Lower Body,1
+Fusion/center,q0149,0149,Bags,56
+Fusion/center,q0150,0150,Whole Body,1
+Fusion/center,q0151,0151,Lower Body,1
+Fusion/center,q0152,0152,Outwear,70
+Fusion/center,q0153,0153,Upper Body,6
+Fusion/center,q0154,0154,Upper Body,114
+Fusion/center,q0155,0155,Upper Body,24
+Fusion/center,q0156,0156,Outwear,29
+Fusion/center,q0157,0157,Lower Body,1
+Fusion/center,q0158,0158,Outwear,1
+Fusion/center,q0159,0159,Lower Body,2
+Fusion/center,q0160,0160,Whole Body,1
+Fusion/center,q0161,0161,Upper Body,56
+Fusion/center,q0162,0162,Outwear,2
+Fusion/center,q0163,0163,Lower Body,27
+Fusion/center,q0164,0164,Outwear,1
+Fusion/center,q0165,0165,Outwear,1
+Fusion/center,q0166,0166,Whole Body,7
+Fusion/center,q0167,0167,Outwear,58
+Fusion/center,q0168,0168,Outwear,1
+Fusion/center,q0169,0169,Upper Body,14
+Fusion/center,q0170,0170,Bags,161
+Fusion/center,q0171,0171,Lower Body,1
+Fusion/center,q0172,0172,Bags,186
+Fusion/center,q0173,0173,Whole Body,11
+Fusion/center,q0174,0174,Lower Body,1
+Fusion/center,q0175,0175,Outwear,100
+Fusion/center,q0176,0176,Lower Body,118
+Fusion/center,q0177,0177,Bags,207
+Fusion/center,q0178,0178,Lower Body,106
+Fusion/center,q0179,0179,Whole Body,25
+Fusion/center,q0180,0180,Upper Body,13
+Fusion/center,q0181,0181,Outwear,2
+Fusion/center,q0182,0182,Head,153
+Fusion/center,q0183,0183,Upper Body,1
+Fusion/center,q0184,0184,Whole Body,45
+Fusion/center,q0185,0185,Whole Body,9
+Fusion/center,q0186,0186,Bags,95
+Fusion/center,q0187,0187,Lower Body,87
+Fusion/center,q0188,0188,Bags,141
+Fusion/center,q0189,0189,Whole Body,1
+Fusion/center,q0190,0190,Bags,178
+Fusion/center,q0191,0191,Outwear,1
+Fusion/center,q0192,0192,Bags,122
+Fusion/center,q0193,0193,Neck,33
+Fusion/center,q0194,0194,Lower Body,18
+Fusion/center,q0195,0195,Whole Body,31
+Fusion/center,q0196,0196,Whole Body,3
+Fusion/center,q0197,0197,Whole Body,18
+Fusion/center,q0198,0198,Whole Body,1
+Fusion/center,q0199,0199,Bags,4
+Fusion/center,q0200,0200,Outwear,38
+Fusion/center,q0201,0201,Lower Body,1
+Fusion/center,q0202,0202,Whole Body,1
+Fusion/center,q0203,0203,Lower Body,118
+Fusion/center,q0204,0204,Lower Body,13
+Fusion/center,q0205,0205,Lower Body,111
+Fusion/center,q0206,0206,Outwear,144
+Fusion/center,q0207,0207,Whole Body,8
+Fusion/center,q0208,0208,Whole Body,1
+Fusion/center,q0209,0209,Outwear,1
+Fusion/center,q0210,0210,Whole Body,2
+Fusion/center,q0211,0211,Upper Body,95
+Fusion/center,q0212,0212,Bags,139
+Fusion/center,q0213,0213,Whole Body,1
+Fusion/center,q0214,0214,Upper Body,75
+Fusion/center,q0215,0215,Outwear,1
+Fusion/center,q0216,0216,Whole Body,2
+Fusion/center,q0217,0217,Whole Body,28
+Fusion/center,q0218,0218,Lower Body,50
+Fusion/center,q0219,0219,Lower Body,177
+Fusion/center,q0220,0220,Lower Body,1
+Fusion/center,q0221,0221,Upper Body,99
+Fusion/center,q0222,0222,Head,173
+Fusion/center,q0223,0223,Outwear,16
+Fusion/center,q0224,0224,Outwear,2
+Fusion/center,q0225,0225,Whole Body,1
+Fusion/center,q0226,0226,Upper Body,1
+Fusion/center,q0227,0227,Outwear,17
+Fusion/center,q0228,0228,Whole Body,1
+Fusion/center,q0229,0229,Whole Body,1
+Fusion/center,q0230,0230,Lower Body,7
+Fusion/center,q0231,0231,Upper Body,7
+Fusion/center,q0232,0232,Lower Body,3
+Fusion/center,q0233,0233,Upper Body,88
+Fusion/center,q0234,0234,Outwear,10
+Fusion/center,q0235,0235,Bags,227
+Fusion/center,q0236,0236,Whole Body,1
+Fusion/center,q0237,0237,Outwear,68
+Fusion/center,q0238,0238,Lower Body,5
+Fusion/center,q0239,0239,Bags,201
+HSV/category,q0000,0000,Outwear,86
+HSV/category,q0001,0001,Bags,43
+HSV/category,q0002,0002,Upper Body,3
+HSV/category,q0003,0003,Outwear,164
+HSV/category,q0004,0004,Lower Body,25
+HSV/category,q0005,0005,Whole Body,23
+HSV/category,q0006,0006,Bags,2
+HSV/category,q0007,0007,Whole Body,20
+HSV/category,q0008,0008,Bags,92
+HSV/category,q0009,0009,Lower Body,16
+HSV/category,q0010,0010,Upper Body,38
+HSV/category,q0011,0011,Bags,1
+HSV/category,q0012,0012,Lower Body,42
+HSV/category,q0013,0013,Outwear,169
+HSV/category,q0014,0014,Whole Body,208
+HSV/category,q0015,0015,Lower Body,38
+HSV/category,q0016,0016,Whole Body,3
+HSV/category,q0017,0017,Outwear,1
+HSV/category,q0018,0018,Lower Body,32
+HSV/category,q0019,0019,Lower Body,61
+HSV/category,q0020,0020,Whole Body,10
+HSV/category,q0021,0021,Upper Body,75
+HSV/category,q0022,0022,Whole Body,7
+HSV/category,q0023,0023,Lower Body,1
+HSV/category,q0024,0024,Outwear,3
+HSV/category,q0025,0025,Outwear,159
+HSV/category,q0026,0026,Head,42
+HSV/category,q0027,0027,Feet,32
+HSV/category,q0028,0028,Upper Body,1
+HSV/category,q0029,0029,Upper Body,50
+HSV/category,q0030,0030,Whole Body,1
+HSV/category,q0031,0031,Feet,1
+HSV/category,q0032,0032,Lower Body,102
+HSV/category,q0033,0033,Lower Body,63
+HSV/category,q0034,0034,Outwear,53
+HSV/category,q0035,0035,Outwear,11
+HSV/category,q0036,0036,Lower Body,140
+HSV/category,q0037,0037,Lower Body,169
+HSV/category,q0038,0038,Outwear,18
+HSV/category,q0039,0039,Lower Body,3
+HSV/category,q0040,0040,Lower Body,103
+HSV/category,q0041,0041,Whole Body,78
+HSV/category,q0042,0042,Whole Body,1
+HSV/category,q0043,0043,Upper Body,11
+HSV/category,q0044,0044,Feet,38
+HSV/category,q0045,0045,Waist,188
+HSV/category,q0046,0046,Upper Body,170
+HSV/category,q0047,0047,Outwear,1
+HSV/category,q0048,0048,Outwear,10
+HSV/category,q0049,0049,Bags,55
+HSV/category,q0050,0050,Lower Body,18
+HSV/category,q0051,0051,Lower Body,1
+HSV/category,q0052,0052,Whole Body,14
+HSV/category,q0053,0053,Lower Body,2
+HSV/category,q0054,0054,Lower Body,3
+HSV/category,q0055,0055,Bags,52
+HSV/category,q0056,0056,Lower Body,71
+HSV/category,q0057,0057,Whole Body,153
+HSV/category,q0058,0058,Upper Body,58
+HSV/category,q0059,0059,Bags,134
+HSV/category,q0060,0060,Lower Body,5
+HSV/category,q0061,0061,Outwear,2
+HSV/category,q0062,0062,Upper Body,1
+HSV/category,q0063,0063,Lower Body,220
+HSV/category,q0064,0064,Hands,37
+HSV/category,q0065,0065,Whole Body,1
+HSV/category,q0066,0066,Upper Body,2
+HSV/category,q0067,0067,Lower Body,1
+HSV/category,q0068,0068,Upper Body,1
+HSV/category,q0069,0069,Upper Body,240
+HSV/category,q0070,0070,Upper Body,30
+HSV/category,q0071,0071,Outwear,12
+HSV/category,q0072,0072,Lower Body,1
+HSV/category,q0073,0073,Lower Body,26
+HSV/category,q0074,0074,Whole Body,5
+HSV/category,q0075,0075,Outwear,1
+HSV/category,q0076,0076,Bags,54
+HSV/category,q0077,0077,Upper Body,45
+HSV/category,q0078,0078,Bags,27
+HSV/category,q0079,0079,Whole Body,189
+HSV/category,q0080,0080,Whole Body,39
+HSV/category,q0081,0081,Whole Body,3
+HSV/category,q0082,0082,Bags,43
+HSV/category,q0083,0083,Upper Body,1
+HSV/category,q0084,0084,Upper Body,5
+HSV/category,q0085,0085,Whole Body,7
+HSV/category,q0086,0086,Bags,69
+HSV/category,q0087,0087,Upper Body,227
+HSV/category,q0088,0088,Upper Body,1
+HSV/category,q0089,0089,Outwear,6
+HSV/category,q0090,0090,Feet,10
+HSV/category,q0091,0091,Upper Body,27
+HSV/category,q0092,0092,Feet,18
+HSV/category,q0093,0093,Whole Body,212
+HSV/category,q0094,0094,Outwear,54
+HSV/category,q0095,0095,Bags,128
+HSV/category,q0096,0096,Whole Body,17
+HSV/category,q0097,0097,Outwear,191
+HSV/category,q0098,0098,Upper Body,1
+HSV/category,q0099,0099,Whole Body,23
+HSV/category,q0100,0100,Bags,30
+HSV/category,q0101,0101,Outwear,44
+HSV/category,q0102,0102,Whole Body,13
+HSV/category,q0103,0103,Whole Body,23
+HSV/category,q0104,0104,Lower Body,1
+HSV/category,q0105,0105,Bags,13
+HSV/category,q0106,0106,Upper Body,1
+HSV/category,q0107,0107,Lower Body,14
+HSV/category,q0108,0108,Hands,88
+HSV/category,q0109,0109,Upper Body,24
+HSV/category,q0110,0110,Outwear,197
+HSV/category,q0111,0111,Lower Body,1
+HSV/category,q0112,0112,Upper Body,30
+HSV/category,q0113,0113,Outwear,4
+HSV/category,q0114,0114,Bags,10
+HSV/category,q0115,0115,Outwear,138
+HSV/category,q0116,0116,Upper Body,179
+HSV/category,q0117,0117,Lower Body,71
+HSV/category,q0118,0118,Lower Body,137
+HSV/category,q0119,0119,Lower Body,163
+HSV/category,q0120,0120,Upper Body,85
+HSV/category,q0121,0121,Outwear,98
+HSV/category,q0122,0122,Head,15
+HSV/category,q0123,0123,Lower Body,4
+HSV/category,q0124,0124,Whole Body,237
+HSV/category,q0125,0125,Bags,31
+HSV/category,q0126,0126,Outwear,33
+HSV/category,q0127,0127,Outwear,21
+HSV/category,q0128,0128,Bags,15
+HSV/category,q0129,0129,Outwear,23
+HSV/category,q0130,0130,Whole Body,18
+HSV/category,q0131,0131,Upper Body,23
+HSV/category,q0132,0132,Outwear,149
+HSV/category,q0133,0133,Whole Body,210
+HSV/category,q0134,0134,Upper Body,6
+HSV/category,q0135,0135,Outwear,150
+HSV/category,q0136,0136,Outwear,154
+HSV/category,q0137,0137,Waist,12
+HSV/category,q0138,0138,Whole Body,100
+HSV/category,q0139,0139,Outwear,12
+HSV/category,q0140,0140,Whole Body,7
+HSV/category,q0141,0141,Upper Body,55
+HSV/category,q0142,0142,Bags,67
+HSV/category,q0143,0143,Upper Body,25
+HSV/category,q0144,0144,Outwear,154
+HSV/category,q0145,0145,Outwear,1
+HSV/category,q0146,0146,Lower Body,129
+HSV/category,q0147,0147,Bags,1
+HSV/category,q0148,0148,Lower Body,27
+HSV/category,q0149,0149,Bags,23
+HSV/category,q0150,0150,Whole Body,11
+HSV/category,q0151,0151,Lower Body,17
+HSV/category,q0152,0152,Outwear,181
+HSV/category,q0153,0153,Upper Body,4
+HSV/category,q0154,0154,Upper Body,72
+HSV/category,q0155,0155,Upper Body,41
+HSV/category,q0156,0156,Outwear,169
+HSV/category,q0157,0157,Lower Body,61
+HSV/category,q0158,0158,Outwear,5
+HSV/category,q0159,0159,Lower Body,1
+HSV/category,q0160,0160,Whole Body,13
+HSV/category,q0161,0161,Upper Body,18
+HSV/category,q0162,0162,Outwear,4
+HSV/category,q0163,0163,Lower Body,37
+HSV/category,q0164,0164,Outwear,1
+HSV/category,q0165,0165,Outwear,13
+HSV/category,q0166,0166,Whole Body,51
+HSV/category,q0167,0167,Outwear,147
+HSV/category,q0168,0168,Outwear,1
+HSV/category,q0169,0169,Upper Body,4
+HSV/category,q0170,0170,Bags,4
+HSV/category,q0171,0171,Lower Body,1
+HSV/category,q0172,0172,Bags,146
+HSV/category,q0173,0173,Whole Body,101
+HSV/category,q0174,0174,Lower Body,20
+HSV/category,q0175,0175,Outwear,204
+HSV/category,q0176,0176,Lower Body,2
+HSV/category,q0177,0177,Bags,116
+HSV/category,q0178,0178,Lower Body,29
+HSV/category,q0179,0179,Whole Body,106
+HSV/category,q0180,0180,Upper Body,221
+HSV/category,q0181,0181,Outwear,5
+HSV/category,q0182,0182,Head,14
+HSV/category,q0183,0183,Upper Body,45
+HSV/category,q0184,0184,Whole Body,70
+HSV/category,q0185,0185,Whole Body,212
+HSV/category,q0186,0186,Bags,36
+HSV/category,q0187,0187,Lower Body,66
+HSV/category,q0188,0188,Bags,23
+HSV/category,q0189,0189,Whole Body,54
+HSV/category,q0190,0190,Bags,29
+HSV/category,q0191,0191,Outwear,6
+HSV/category,q0192,0192,Bags,66
+HSV/category,q0193,0193,Neck,8
+HSV/category,q0194,0194,Lower Body,5
+HSV/category,q0195,0195,Whole Body,76
+HSV/category,q0196,0196,Whole Body,140
+HSV/category,q0197,0197,Whole Body,26
+HSV/category,q0198,0198,Whole Body,16
+HSV/category,q0199,0199,Bags,6
+HSV/category,q0200,0200,Outwear,155
+HSV/category,q0201,0201,Lower Body,19
+HSV/category,q0202,0202,Whole Body,5
+HSV/category,q0203,0203,Lower Body,39
+HSV/category,q0204,0204,Lower Body,3
+HSV/category,q0205,0205,Lower Body,69
+HSV/category,q0206,0206,Outwear,231
+HSV/category,q0207,0207,Whole Body,17
+HSV/category,q0208,0208,Whole Body,6
+HSV/category,q0209,0209,Outwear,1
+HSV/category,q0210,0210,Whole Body,28
+HSV/category,q0211,0211,Upper Body,6
+HSV/category,q0212,0212,Bags,102
+HSV/category,q0213,0213,Whole Body,1
+HSV/category,q0214,0214,Upper Body,183
+HSV/category,q0215,0215,Outwear,1
+HSV/category,q0216,0216,Whole Body,3
+HSV/category,q0217,0217,Whole Body,36
+HSV/category,q0218,0218,Lower Body,1
+HSV/category,q0219,0219,Lower Body,195
+HSV/category,q0220,0220,Lower Body,1
+HSV/category,q0221,0221,Upper Body,156
+HSV/category,q0222,0222,Head,2
+HSV/category,q0223,0223,Outwear,47
+HSV/category,q0224,0224,Outwear,21
+HSV/category,q0225,0225,Whole Body,3
+HSV/category,q0226,0226,Upper Body,1
+HSV/category,q0227,0227,Outwear,202
+HSV/category,q0228,0228,Whole Body,12
+HSV/category,q0229,0229,Whole Body,15
+HSV/category,q0230,0230,Lower Body,5
+HSV/category,q0231,0231,Upper Body,13
+HSV/category,q0232,0232,Lower Body,21
+HSV/category,q0233,0233,Upper Body,194
+HSV/category,q0234,0234,Outwear,15
+HSV/category,q0235,0235,Bags,54
+HSV/category,q0236,0236,Whole Body,46
+HSV/category,q0237,0237,Outwear,158
+HSV/category,q0238,0238,Lower Body,121
+HSV/category,q0239,0239,Bags,117
+HOG/category,q0000,0000,Outwear,81
+HOG/category,q0001,0001,Bags,237
+HOG/category,q0002,0002,Upper Body,126
+HOG/category,q0003,0003,Outwear,97
+HOG/category,q0004,0004,Lower Body,48
+HOG/category,q0005,0005,Whole Body,137
+HOG/category,q0006,0006,Bags,179
+HOG/category,q0007,0007,Whole Body,30
+HOG/category,q0008,0008,Bags,200
+HOG/category,q0009,0009,Lower Body,110
+HOG/category,q0010,0010,Upper Body,37
+HOG/category,q0011,0011,Bags,235
+HOG/category,q0012,0012,Lower Body,88
+HOG/category,q0013,0013,Outwear,106
+HOG/category,q0014,0014,Whole Body,1
+HOG/category,q0015,0015,Lower Body,17
+HOG/category,q0016,0016,Whole Body,65
+HOG/category,q0017,0017,Outwear,1
+HOG/category,q0018,0018,Lower Body,79
+HOG/category,q0019,0019,Lower Body,25
+HOG/category,q0020,0020,Whole Body,130
+HOG/category,q0021,0021,Upper Body,27
+HOG/category,q0022,0022,Whole Body,13
+HOG/category,q0023,0023,Lower Body,27
+HOG/category,q0024,0024,Outwear,102
+HOG/category,q0025,0025,Outwear,177
+HOG/category,q0026,0026,Head,113
+HOG/category,q0027,0027,Feet,160
+HOG/category,q0028,0028,Upper Body,174
+HOG/category,q0029,0029,Upper Body,238
+HOG/category,q0030,0030,Whole Body,150
+HOG/category,q0031,0031,Feet,222
+HOG/category,q0032,0032,Lower Body,153
+HOG/category,q0033,0033,Lower Body,13
+HOG/category,q0034,0034,Outwear,24
+HOG/category,q0035,0035,Outwear,13
+HOG/category,q0036,0036,Lower Body,29
+HOG/category,q0037,0037,Lower Body,88
+HOG/category,q0038,0038,Outwear,76
+HOG/category,q0039,0039,Lower Body,122
+HOG/category,q0040,0040,Lower Body,136
+HOG/category,q0041,0041,Whole Body,33
+HOG/category,q0042,0042,Whole Body,86
+HOG/category,q0043,0043,Upper Body,176
+HOG/category,q0044,0044,Feet,189
+HOG/category,q0045,0045,Waist,116
+HOG/category,q0046,0046,Upper Body,77
+HOG/category,q0047,0047,Outwear,8
+HOG/category,q0048,0048,Outwear,177
+HOG/category,q0049,0049,Bags,217
+HOG/category,q0050,0050,Lower Body,129
+HOG/category,q0051,0051,Lower Body,31
+HOG/category,q0052,0052,Whole Body,9
+HOG/category,q0053,0053,Lower Body,76
+HOG/category,q0054,0054,Lower Body,2
+HOG/category,q0055,0055,Bags,228
+HOG/category,q0056,0056,Lower Body,43
+HOG/category,q0057,0057,Whole Body,93
+HOG/category,q0058,0058,Upper Body,63
+HOG/category,q0059,0059,Bags,161
+HOG/category,q0060,0060,Lower Body,58
+HOG/category,q0061,0061,Outwear,4
+HOG/category,q0062,0062,Upper Body,1
+HOG/category,q0063,0063,Lower Body,22
+HOG/category,q0064,0064,Hands,162
+HOG/category,q0065,0065,Whole Body,71
+HOG/category,q0066,0066,Upper Body,46
+HOG/category,q0067,0067,Lower Body,43
+HOG/category,q0068,0068,Upper Body,3
+HOG/category,q0069,0069,Upper Body,143
+HOG/category,q0070,0070,Upper Body,228
+HOG/category,q0071,0071,Outwear,38
+HOG/category,q0072,0072,Lower Body,157
+HOG/category,q0073,0073,Lower Body,77
+HOG/category,q0074,0074,Whole Body,69
+HOG/category,q0075,0075,Outwear,50
+HOG/category,q0076,0076,Bags,227
+HOG/category,q0077,0077,Upper Body,202
+HOG/category,q0078,0078,Bags,154
+HOG/category,q0079,0079,Whole Body,1
+HOG/category,q0080,0080,Whole Body,8
+HOG/category,q0081,0081,Whole Body,39
+HOG/category,q0082,0082,Bags,212
+HOG/category,q0083,0083,Upper Body,7
+HOG/category,q0084,0084,Upper Body,120
+HOG/category,q0085,0085,Whole Body,14
+HOG/category,q0086,0086,Bags,205
+HOG/category,q0087,0087,Upper Body,56
+HOG/category,q0088,0088,Upper Body,66
+HOG/category,q0089,0089,Outwear,8
+HOG/category,q0090,0090,Feet,231
+HOG/category,q0091,0091,Upper Body,205
+HOG/category,q0092,0092,Feet,183
+HOG/category,q0093,0093,Whole Body,105
+HOG/category,q0094,0094,Outwear,8
+HOG/category,q0095,0095,Bags,150
+HOG/category,q0096,0096,Whole Body,8
+HOG/category,q0097,0097,Outwear,126
+HOG/category,q0098,0098,Upper Body,22
+HOG/category,q0099,0099,Whole Body,7
+HOG/category,q0100,0100,Bags,212
+HOG/category,q0101,0101,Outwear,2
+HOG/category,q0102,0102,Whole Body,188
+HOG/category,q0103,0103,Whole Body,39
+HOG/category,q0104,0104,Lower Body,79
+HOG/category,q0105,0105,Bags,126
+HOG/category,q0106,0106,Upper Body,2
+HOG/category,q0107,0107,Lower Body,11
+HOG/category,q0108,0108,Hands,45
+HOG/category,q0109,0109,Upper Body,201
+HOG/category,q0110,0110,Outwear,130
+HOG/category,q0111,0111,Lower Body,101
+HOG/category,q0112,0112,Upper Body,9
+HOG/category,q0113,0113,Outwear,1
+HOG/category,q0114,0114,Bags,239
+HOG/category,q0115,0115,Outwear,76
+HOG/category,q0116,0116,Upper Body,113
+HOG/category,q0117,0117,Lower Body,13
+HOG/category,q0118,0118,Lower Body,17
+HOG/category,q0119,0119,Lower Body,119
+HOG/category,q0120,0120,Upper Body,116
+HOG/category,q0121,0121,Outwear,93
+HOG/category,q0122,0122,Head,240
+HOG/category,q0123,0123,Lower Body,62
+HOG/category,q0124,0124,Whole Body,1
+HOG/category,q0125,0125,Bags,101
+HOG/category,q0126,0126,Outwear,60
+HOG/category,q0127,0127,Outwear,11
+HOG/category,q0128,0128,Bags,169
+HOG/category,q0129,0129,Outwear,21
+HOG/category,q0130,0130,Whole Body,70
+HOG/category,q0131,0131,Upper Body,58
+HOG/category,q0132,0132,Outwear,146
+HOG/category,q0133,0133,Whole Body,6
+HOG/category,q0134,0134,Upper Body,84
+HOG/category,q0135,0135,Outwear,122
+HOG/category,q0136,0136,Outwear,126
+HOG/category,q0137,0137,Waist,141
+HOG/category,q0138,0138,Whole Body,39
+HOG/category,q0139,0139,Outwear,9
+HOG/category,q0140,0140,Whole Body,31
+HOG/category,q0141,0141,Upper Body,124
+HOG/category,q0142,0142,Bags,222
+HOG/category,q0143,0143,Upper Body,118
+HOG/category,q0144,0144,Outwear,139
+HOG/category,q0145,0145,Outwear,90
+HOG/category,q0146,0146,Lower Body,74
+HOG/category,q0147,0147,Bags,174
+HOG/category,q0148,0148,Lower Body,36
+HOG/category,q0149,0149,Bags,80
+HOG/category,q0150,0150,Whole Body,39
+HOG/category,q0151,0151,Lower Body,45
+HOG/category,q0152,0152,Outwear,102
+HOG/category,q0153,0153,Upper Body,4
+HOG/category,q0154,0154,Upper Body,94
+HOG/category,q0155,0155,Upper Body,89
+HOG/category,q0156,0156,Outwear,153
+HOG/category,q0157,0157,Lower Body,56
+HOG/category,q0158,0158,Outwear,12
+HOG/category,q0159,0159,Lower Body,4
+HOG/category,q0160,0160,Whole Body,43
+HOG/category,q0161,0161,Upper Body,189
+HOG/category,q0162,0162,Outwear,102
+HOG/category,q0163,0163,Lower Body,120
+HOG/category,q0164,0164,Outwear,155
+HOG/category,q0165,0165,Outwear,22
+HOG/category,q0166,0166,Whole Body,142
+HOG/category,q0167,0167,Outwear,150
+HOG/category,q0168,0168,Outwear,6
+HOG/category,q0169,0169,Upper Body,122
+HOG/category,q0170,0170,Bags,155
+HOG/category,q0171,0171,Lower Body,90
+HOG/category,q0172,0172,Bags,202
+HOG/category,q0173,0173,Whole Body,105
+HOG/category,q0174,0174,Lower Body,109
+HOG/category,q0175,0175,Outwear,125
+HOG/category,q0176,0176,Lower Body,207
+HOG/category,q0177,0177,Bags,234
+HOG/category,q0178,0178,Lower Body,204
+HOG/category,q0179,0179,Whole Body,128
+HOG/category,q0180,0180,Upper Body,79
+HOG/category,q0181,0181,Outwear,74
+HOG/category,q0182,0182,Head,217
+HOG/category,q0183,0183,Upper Body,15
+HOG/category,q0184,0184,Whole Body,64
+HOG/category,q0185,0185,Whole Body,1
+HOG/category,q0186,0186,Bags,218
+HOG/category,q0187,0187,Lower Body,29
+HOG/category,q0188,0188,Bags,210
+HOG/category,q0189,0189,Whole Body,58
+HOG/category,q0190,0190,Bags,223
+HOG/category,q0191,0191,Outwear,4
+HOG/category,q0192,0192,Bags,216
+HOG/category,q0193,0193,Neck,7
+HOG/category,q0194,0194,Lower Body,50
+HOG/category,q0195,0195,Whole Body,137
+HOG/category,q0196,0196,Whole Body,1
+HOG/category,q0197,0197,Whole Body,5
+HOG/category,q0198,0198,Whole Body,11
+HOG/category,q0199,0199,Bags,166
+HOG/category,q0200,0200,Outwear,54
+HOG/category,q0201,0201,Lower Body,17
+HOG/category,q0202,0202,Whole Body,57
+HOG/category,q0203,0203,Lower Body,152
+HOG/category,q0204,0204,Lower Body,53
+HOG/category,q0205,0205,Lower Body,171
+HOG/category,q0206,0206,Outwear,136
+HOG/category,q0207,0207,Whole Body,7
+HOG/category,q0208,0208,Whole Body,7
+HOG/category,q0209,0209,Outwear,47
+HOG/category,q0210,0210,Whole Body,1
+HOG/category,q0211,0211,Upper Body,73
+HOG/category,q0212,0212,Bags,215
+HOG/category,q0213,0213,Whole Body,90
+HOG/category,q0214,0214,Upper Body,123
+HOG/category,q0215,0215,Outwear,15
+HOG/category,q0216,0216,Whole Body,1
+HOG/category,q0217,0217,Whole Body,13
+HOG/category,q0218,0218,Lower Body,92
+HOG/category,q0219,0219,Lower Body,170
+HOG/category,q0220,0220,Lower Body,4
+HOG/category,q0221,0221,Upper Body,20
+HOG/category,q0222,0222,Head,193
+HOG/category,q0223,0223,Outwear,82
+HOG/category,q0224,0224,Outwear,77
+HOG/category,q0225,0225,Whole Body,34
+HOG/category,q0226,0226,Upper Body,23
+HOG/category,q0227,0227,Outwear,94
+HOG/category,q0228,0228,Whole Body,15
+HOG/category,q0229,0229,Whole Body,9
+HOG/category,q0230,0230,Lower Body,43
+HOG/category,q0231,0231,Upper Body,113
+HOG/category,q0232,0232,Lower Body,18
+HOG/category,q0233,0233,Upper Body,110
+HOG/category,q0234,0234,Outwear,170
+HOG/category,q0235,0235,Bags,147
+HOG/category,q0236,0236,Whole Body,16
+HOG/category,q0237,0237,Outwear,204
+HOG/category,q0238,0238,Lower Body,73
+HOG/category,q0239,0239,Bags,230
+MobileNetV3/category,q0000,0000,Outwear,56
+MobileNetV3/category,q0001,0001,Bags,223
+MobileNetV3/category,q0002,0002,Upper Body,6
+MobileNetV3/category,q0003,0003,Outwear,17
+MobileNetV3/category,q0004,0004,Lower Body,115
+MobileNetV3/category,q0005,0005,Whole Body,21
+MobileNetV3/category,q0006,0006,Bags,71
+MobileNetV3/category,q0007,0007,Whole Body,39
+MobileNetV3/category,q0008,0008,Bags,166
+MobileNetV3/category,q0009,0009,Lower Body,1
+MobileNetV3/category,q0010,0010,Upper Body,40
+MobileNetV3/category,q0011,0011,Bags,115
+MobileNetV3/category,q0012,0012,Lower Body,101
+MobileNetV3/category,q0013,0013,Outwear,19
+MobileNetV3/category,q0014,0014,Whole Body,1
+MobileNetV3/category,q0015,0015,Lower Body,10
+MobileNetV3/category,q0016,0016,Whole Body,1
+MobileNetV3/category,q0017,0017,Outwear,1
+MobileNetV3/category,q0018,0018,Lower Body,129
+MobileNetV3/category,q0019,0019,Lower Body,8
+MobileNetV3/category,q0020,0020,Whole Body,13
+MobileNetV3/category,q0021,0021,Upper Body,24
+MobileNetV3/category,q0022,0022,Whole Body,32
+MobileNetV3/category,q0023,0023,Lower Body,2
+MobileNetV3/category,q0024,0024,Outwear,2
+MobileNetV3/category,q0025,0025,Outwear,10
+MobileNetV3/category,q0026,0026,Head,1
+MobileNetV3/category,q0027,0027,Feet,33
+MobileNetV3/category,q0028,0028,Upper Body,21
+MobileNetV3/category,q0029,0029,Upper Body,147
+MobileNetV3/category,q0030,0030,Whole Body,1
+MobileNetV3/category,q0031,0031,Feet,1
+MobileNetV3/category,q0032,0032,Lower Body,72
+MobileNetV3/category,q0033,0033,Lower Body,1
+MobileNetV3/category,q0034,0034,Outwear,18
+MobileNetV3/category,q0035,0035,Outwear,3
+MobileNetV3/category,q0036,0036,Lower Body,59
+MobileNetV3/category,q0037,0037,Lower Body,12
+MobileNetV3/category,q0038,0038,Outwear,31
+MobileNetV3/category,q0039,0039,Lower Body,32
+MobileNetV3/category,q0040,0040,Lower Body,54
+MobileNetV3/category,q0041,0041,Whole Body,4
+MobileNetV3/category,q0042,0042,Whole Body,1
+MobileNetV3/category,q0043,0043,Upper Body,2
+MobileNetV3/category,q0044,0044,Feet,14
+MobileNetV3/category,q0045,0045,Waist,196
+MobileNetV3/category,q0046,0046,Upper Body,3
+MobileNetV3/category,q0047,0047,Outwear,1
+MobileNetV3/category,q0048,0048,Outwear,14
+MobileNetV3/category,q0049,0049,Bags,161
+MobileNetV3/category,q0050,0050,Lower Body,2
+MobileNetV3/category,q0051,0051,Lower Body,6
+MobileNetV3/category,q0052,0052,Whole Body,12
+MobileNetV3/category,q0053,0053,Lower Body,137
+MobileNetV3/category,q0054,0054,Lower Body,41
+MobileNetV3/category,q0055,0055,Bags,196
+MobileNetV3/category,q0056,0056,Lower Body,26
+MobileNetV3/category,q0057,0057,Whole Body,8
+MobileNetV3/category,q0058,0058,Upper Body,2
+MobileNetV3/category,q0059,0059,Bags,87
+MobileNetV3/category,q0060,0060,Lower Body,1
+MobileNetV3/category,q0061,0061,Outwear,1
+MobileNetV3/category,q0062,0062,Upper Body,1
+MobileNetV3/category,q0063,0063,Lower Body,4
+MobileNetV3/category,q0064,0064,Hands,56
+MobileNetV3/category,q0065,0065,Whole Body,3
+MobileNetV3/category,q0066,0066,Upper Body,1
+MobileNetV3/category,q0067,0067,Lower Body,3
+MobileNetV3/category,q0068,0068,Upper Body,62
+MobileNetV3/category,q0069,0069,Upper Body,5
+MobileNetV3/category,q0070,0070,Upper Body,51
+MobileNetV3/category,q0071,0071,Outwear,1
+MobileNetV3/category,q0072,0072,Lower Body,137
+MobileNetV3/category,q0073,0073,Lower Body,27
+MobileNetV3/category,q0074,0074,Whole Body,1
+MobileNetV3/category,q0075,0075,Outwear,1
+MobileNetV3/category,q0076,0076,Bags,180
+MobileNetV3/category,q0077,0077,Upper Body,13
+MobileNetV3/category,q0078,0078,Bags,51
+MobileNetV3/category,q0079,0079,Whole Body,1
+MobileNetV3/category,q0080,0080,Whole Body,5
+MobileNetV3/category,q0081,0081,Whole Body,46
+MobileNetV3/category,q0082,0082,Bags,196
+MobileNetV3/category,q0083,0083,Upper Body,1
+MobileNetV3/category,q0084,0084,Upper Body,2
+MobileNetV3/category,q0085,0085,Whole Body,2
+MobileNetV3/category,q0086,0086,Bags,113
+MobileNetV3/category,q0087,0087,Upper Body,1
+MobileNetV3/category,q0088,0088,Upper Body,1
+MobileNetV3/category,q0089,0089,Outwear,1
+MobileNetV3/category,q0090,0090,Feet,1
+MobileNetV3/category,q0091,0091,Upper Body,70
+MobileNetV3/category,q0092,0092,Feet,205
+MobileNetV3/category,q0093,0093,Whole Body,38
+MobileNetV3/category,q0094,0094,Outwear,1
+MobileNetV3/category,q0095,0095,Bags,79
+MobileNetV3/category,q0096,0096,Whole Body,3
+MobileNetV3/category,q0097,0097,Outwear,73
+MobileNetV3/category,q0098,0098,Upper Body,7
+MobileNetV3/category,q0099,0099,Whole Body,3
+MobileNetV3/category,q0100,0100,Bags,230
+MobileNetV3/category,q0101,0101,Outwear,19
+MobileNetV3/category,q0102,0102,Whole Body,122
+MobileNetV3/category,q0103,0103,Whole Body,1
+MobileNetV3/category,q0104,0104,Lower Body,41
+MobileNetV3/category,q0105,0105,Bags,32
+MobileNetV3/category,q0106,0106,Upper Body,1
+MobileNetV3/category,q0107,0107,Lower Body,2
+MobileNetV3/category,q0108,0108,Hands,14
+MobileNetV3/category,q0109,0109,Upper Body,2
+MobileNetV3/category,q0110,0110,Outwear,37
+MobileNetV3/category,q0111,0111,Lower Body,3
+MobileNetV3/category,q0112,0112,Upper Body,1
+MobileNetV3/category,q0113,0113,Outwear,2
+MobileNetV3/category,q0114,0114,Bags,177
+MobileNetV3/category,q0115,0115,Outwear,42
+MobileNetV3/category,q0116,0116,Upper Body,15
+MobileNetV3/category,q0117,0117,Lower Body,11
+MobileNetV3/category,q0118,0118,Lower Body,11
+MobileNetV3/category,q0119,0119,Lower Body,81
+MobileNetV3/category,q0120,0120,Upper Body,1
+MobileNetV3/category,q0121,0121,Outwear,29
+MobileNetV3/category,q0122,0122,Head,108
+MobileNetV3/category,q0123,0123,Lower Body,5
+MobileNetV3/category,q0124,0124,Whole Body,14
+MobileNetV3/category,q0125,0125,Bags,1
+MobileNetV3/category,q0126,0126,Outwear,6
+MobileNetV3/category,q0127,0127,Outwear,2
+MobileNetV3/category,q0128,0128,Bags,5
+MobileNetV3/category,q0129,0129,Outwear,14
+MobileNetV3/category,q0130,0130,Whole Body,90
+MobileNetV3/category,q0131,0131,Upper Body,10
+MobileNetV3/category,q0132,0132,Outwear,1
+MobileNetV3/category,q0133,0133,Whole Body,14
+MobileNetV3/category,q0134,0134,Upper Body,91
+MobileNetV3/category,q0135,0135,Outwear,2
+MobileNetV3/category,q0136,0136,Outwear,17
+MobileNetV3/category,q0137,0137,Waist,94
+MobileNetV3/category,q0138,0138,Whole Body,5
+MobileNetV3/category,q0139,0139,Outwear,4
+MobileNetV3/category,q0140,0140,Whole Body,5
+MobileNetV3/category,q0141,0141,Upper Body,4
+MobileNetV3/category,q0142,0142,Bags,169
+MobileNetV3/category,q0143,0143,Upper Body,5
+MobileNetV3/category,q0144,0144,Outwear,33
+MobileNetV3/category,q0145,0145,Outwear,1
+MobileNetV3/category,q0146,0146,Lower Body,1
+MobileNetV3/category,q0147,0147,Bags,128
+MobileNetV3/category,q0148,0148,Lower Body,5
+MobileNetV3/category,q0149,0149,Bags,168
+MobileNetV3/category,q0150,0150,Whole Body,2
+MobileNetV3/category,q0151,0151,Lower Body,8
+MobileNetV3/category,q0152,0152,Outwear,23
+MobileNetV3/category,q0153,0153,Upper Body,1
+MobileNetV3/category,q0154,0154,Upper Body,38
+MobileNetV3/category,q0155,0155,Upper Body,21
+MobileNetV3/category,q0156,0156,Outwear,13
+MobileNetV3/category,q0157,0157,Lower Body,3
+MobileNetV3/category,q0158,0158,Outwear,3
+MobileNetV3/category,q0159,0159,Lower Body,11
+MobileNetV3/category,q0160,0160,Whole Body,13
+MobileNetV3/category,q0161,0161,Upper Body,15
+MobileNetV3/category,q0162,0162,Outwear,2
+MobileNetV3/category,q0163,0163,Lower Body,36
+MobileNetV3/category,q0164,0164,Outwear,4
+MobileNetV3/category,q0165,0165,Outwear,1
+MobileNetV3/category,q0166,0166,Whole Body,53
+MobileNetV3/category,q0167,0167,Outwear,15
+MobileNetV3/category,q0168,0168,Outwear,1
+MobileNetV3/category,q0169,0169,Upper Body,8
+MobileNetV3/category,q0170,0170,Bags,191
+MobileNetV3/category,q0171,0171,Lower Body,1
+MobileNetV3/category,q0172,0172,Bags,214
+MobileNetV3/category,q0173,0173,Whole Body,31
+MobileNetV3/category,q0174,0174,Lower Body,1
+MobileNetV3/category,q0175,0175,Outwear,19
+MobileNetV3/category,q0176,0176,Lower Body,158
+MobileNetV3/category,q0177,0177,Bags,225
+MobileNetV3/category,q0178,0178,Lower Body,111
+MobileNetV3/category,q0179,0179,Whole Body,22
+MobileNetV3/category,q0180,0180,Upper Body,26
+MobileNetV3/category,q0181,0181,Outwear,23
+MobileNetV3/category,q0182,0182,Head,3
+MobileNetV3/category,q0183,0183,Upper Body,11
+MobileNetV3/category,q0184,0184,Whole Body,109
+MobileNetV3/category,q0185,0185,Whole Body,1
+MobileNetV3/category,q0186,0186,Bags,36
+MobileNetV3/category,q0187,0187,Lower Body,20
+MobileNetV3/category,q0188,0188,Bags,194
+MobileNetV3/category,q0189,0189,Whole Body,2
+MobileNetV3/category,q0190,0190,Bags,181
+MobileNetV3/category,q0191,0191,Outwear,1
+MobileNetV3/category,q0192,0192,Bags,108
+MobileNetV3/category,q0193,0193,Neck,87
+MobileNetV3/category,q0194,0194,Lower Body,4
+MobileNetV3/category,q0195,0195,Whole Body,58
+MobileNetV3/category,q0196,0196,Whole Body,13
+MobileNetV3/category,q0197,0197,Whole Body,53
+MobileNetV3/category,q0198,0198,Whole Body,1
+MobileNetV3/category,q0199,0199,Bags,5
+MobileNetV3/category,q0200,0200,Outwear,9
+MobileNetV3/category,q0201,0201,Lower Body,5
+MobileNetV3/category,q0202,0202,Whole Body,1
+MobileNetV3/category,q0203,0203,Lower Body,130
+MobileNetV3/category,q0204,0204,Lower Body,24
+MobileNetV3/category,q0205,0205,Lower Body,114
+MobileNetV3/category,q0206,0206,Outwear,19
+MobileNetV3/category,q0207,0207,Whole Body,97
+MobileNetV3/category,q0208,0208,Whole Body,8
+MobileNetV3/category,q0209,0209,Outwear,1
+MobileNetV3/category,q0210,0210,Whole Body,1
+MobileNetV3/category,q0211,0211,Upper Body,118
+MobileNetV3/category,q0212,0212,Bags,126
+MobileNetV3/category,q0213,0213,Whole Body,1
+MobileNetV3/category,q0214,0214,Upper Body,2
+MobileNetV3/category,q0215,0215,Outwear,7
+MobileNetV3/category,q0216,0216,Whole Body,28
+MobileNetV3/category,q0217,0217,Whole Body,75
+MobileNetV3/category,q0218,0218,Lower Body,131
+MobileNetV3/category,q0219,0219,Lower Body,121
+MobileNetV3/category,q0220,0220,Lower Body,2
+MobileNetV3/category,q0221,0221,Upper Body,1
+MobileNetV3/category,q0222,0222,Head,1
+MobileNetV3/category,q0223,0223,Outwear,5
+MobileNetV3/category,q0224,0224,Outwear,1
+MobileNetV3/category,q0225,0225,Whole Body,9
+MobileNetV3/category,q0226,0226,Upper Body,1
+MobileNetV3/category,q0227,0227,Outwear,3
+MobileNetV3/category,q0228,0228,Whole Body,1
+MobileNetV3/category,q0229,0229,Whole Body,1
+MobileNetV3/category,q0230,0230,Lower Body,18
+MobileNetV3/category,q0231,0231,Upper Body,9
+MobileNetV3/category,q0232,0232,Lower Body,4
+MobileNetV3/category,q0233,0233,Upper Body,1
+MobileNetV3/category,q0234,0234,Outwear,25
+MobileNetV3/category,q0235,0235,Bags,239
+MobileNetV3/category,q0236,0236,Whole Body,1
+MobileNetV3/category,q0237,0237,Outwear,12
+MobileNetV3/category,q0238,0238,Lower Body,1
+MobileNetV3/category,q0239,0239,Bags,200
+Fusion/category,q0000,0000,Outwear,30
+Fusion/category,q0001,0001,Bags,231
+Fusion/category,q0002,0002,Upper Body,1
+Fusion/category,q0003,0003,Outwear,30
+Fusion/category,q0004,0004,Lower Body,40
+Fusion/category,q0005,0005,Whole Body,19
+Fusion/category,q0006,0006,Bags,5
+Fusion/category,q0007,0007,Whole Body,17
+Fusion/category,q0008,0008,Bags,140
+Fusion/category,q0009,0009,Lower Body,5
+Fusion/category,q0010,0010,Upper Body,15
+Fusion/category,q0011,0011,Bags,156
+Fusion/category,q0012,0012,Lower Body,49
+Fusion/category,q0013,0013,Outwear,36
+Fusion/category,q0014,0014,Whole Body,4
+Fusion/category,q0015,0015,Lower Body,7
+Fusion/category,q0016,0016,Whole Body,1
+Fusion/category,q0017,0017,Outwear,1
+Fusion/category,q0018,0018,Lower Body,85
+Fusion/category,q0019,0019,Lower Body,10
+Fusion/category,q0020,0020,Whole Body,4
+Fusion/category,q0021,0021,Upper Body,20
+Fusion/category,q0022,0022,Whole Body,2
+Fusion/category,q0023,0023,Lower Body,1
+Fusion/category,q0024,0024,Outwear,1
+Fusion/category,q0025,0025,Outwear,35
+Fusion/category,q0026,0026,Head,2
+Fusion/category,q0027,0027,Feet,18
+Fusion/category,q0028,0028,Upper Body,20
+Fusion/category,q0029,0029,Upper Body,183
+Fusion/category,q0030,0030,Whole Body,1
+Fusion/category,q0031,0031,Feet,1
+Fusion/category,q0032,0032,Lower Body,57
+Fusion/category,q0033,0033,Lower Body,3
+Fusion/category,q0034,0034,Outwear,4
+Fusion/category,q0035,0035,Outwear,2
+Fusion/category,q0036,0036,Lower Body,42
+Fusion/category,q0037,0037,Lower Body,18
+Fusion/category,q0038,0038,Outwear,16
+Fusion/category,q0039,0039,Lower Body,23
+Fusion/category,q0040,0040,Lower Body,45
+Fusion/category,q0041,0041,Whole Body,2
+Fusion/category,q0042,0042,Whole Body,2
+Fusion/category,q0043,0043,Upper Body,1
+Fusion/category,q0044,0044,Feet,29
+Fusion/category,q0045,0045,Waist,185
+Fusion/category,q0046,0046,Upper Body,10
+Fusion/category,q0047,0047,Outwear,1
+Fusion/category,q0048,0048,Outwear,11
+Fusion/category,q0049,0049,Bags,162
+Fusion/category,q0050,0050,Lower Body,3
+Fusion/category,q0051,0051,Lower Body,1
+Fusion/category,q0052,0052,Whole Body,4
+Fusion/category,q0053,0053,Lower Body,5
+Fusion/category,q0054,0054,Lower Body,5
+Fusion/category,q0055,0055,Bags,183
+Fusion/category,q0056,0056,Lower Body,28
+Fusion/category,q0057,0057,Whole Body,13
+Fusion/category,q0058,0058,Upper Body,9
+Fusion/category,q0059,0059,Bags,84
+Fusion/category,q0060,0060,Lower Body,1
+Fusion/category,q0061,0061,Outwear,1
+Fusion/category,q0062,0062,Upper Body,1
+Fusion/category,q0063,0063,Lower Body,78
+Fusion/category,q0064,0064,Hands,39
+Fusion/category,q0065,0065,Whole Body,2
+Fusion/category,q0066,0066,Upper Body,1
+Fusion/category,q0067,0067,Lower Body,1
+Fusion/category,q0068,0068,Upper Body,1
+Fusion/category,q0069,0069,Upper Body,131
+Fusion/category,q0070,0070,Upper Body,97
+Fusion/category,q0071,0071,Outwear,1
+Fusion/category,q0072,0072,Lower Body,16
+Fusion/category,q0073,0073,Lower Body,14
+Fusion/category,q0074,0074,Whole Body,1
+Fusion/category,q0075,0075,Outwear,1
+Fusion/category,q0076,0076,Bags,169
+Fusion/category,q0077,0077,Upper Body,37
+Fusion/category,q0078,0078,Bags,26
+Fusion/category,q0079,0079,Whole Body,2
+Fusion/category,q0080,0080,Whole Body,10
+Fusion/category,q0081,0081,Whole Body,20
+Fusion/category,q0082,0082,Bags,170
+Fusion/category,q0083,0083,Upper Body,1
+Fusion/category,q0084,0084,Upper Body,3
+Fusion/category,q0085,0085,Whole Body,1
+Fusion/category,q0086,0086,Bags,161
+Fusion/category,q0087,0087,Upper Body,171
+Fusion/category,q0088,0088,Upper Body,1
+Fusion/category,q0089,0089,Outwear,1
+Fusion/category,q0090,0090,Feet,2
+Fusion/category,q0091,0091,Upper Body,79
+Fusion/category,q0092,0092,Feet,124
+Fusion/category,q0093,0093,Whole Body,172
+Fusion/category,q0094,0094,Outwear,1
+Fusion/category,q0095,0095,Bags,101
+Fusion/category,q0096,0096,Whole Body,6
+Fusion/category,q0097,0097,Outwear,134
+Fusion/category,q0098,0098,Upper Body,1
+Fusion/category,q0099,0099,Whole Body,1
+Fusion/category,q0100,0100,Bags,217
+Fusion/category,q0101,0101,Outwear,7
+Fusion/category,q0102,0102,Whole Body,79
+Fusion/category,q0103,0103,Whole Body,2
+Fusion/category,q0104,0104,Lower Body,18
+Fusion/category,q0105,0105,Bags,20
+Fusion/category,q0106,0106,Upper Body,1
+Fusion/category,q0107,0107,Lower Body,1
+Fusion/category,q0108,0108,Hands,15
+Fusion/category,q0109,0109,Upper Body,10
+Fusion/category,q0110,0110,Outwear,123
+Fusion/category,q0111,0111,Lower Body,1
+Fusion/category,q0112,0112,Upper Body,5
+Fusion/category,q0113,0113,Outwear,1
+Fusion/category,q0114,0114,Bags,184
+Fusion/category,q0115,0115,Outwear,27
+Fusion/category,q0116,0116,Upper Body,49
+Fusion/category,q0117,0117,Lower Body,8
+Fusion/category,q0118,0118,Lower Body,11
+Fusion/category,q0119,0119,Lower Body,88
+Fusion/category,q0120,0120,Upper Body,1
+Fusion/category,q0121,0121,Outwear,25
+Fusion/category,q0122,0122,Head,163
+Fusion/category,q0123,0123,Lower Body,1
+Fusion/category,q0124,0124,Whole Body,91
+Fusion/category,q0125,0125,Bags,4
+Fusion/category,q0126,0126,Outwear,8
+Fusion/category,q0127,0127,Outwear,2
+Fusion/category,q0128,0128,Bags,14
+Fusion/category,q0129,0129,Outwear,6
+Fusion/category,q0130,0130,Whole Body,18
+Fusion/category,q0131,0131,Upper Body,5
+Fusion/category,q0132,0132,Outwear,11
+Fusion/category,q0133,0133,Whole Body,147
+Fusion/category,q0134,0134,Upper Body,34
+Fusion/category,q0135,0135,Outwear,3
+Fusion/category,q0136,0136,Outwear,14
+Fusion/category,q0137,0137,Waist,25
+Fusion/category,q0138,0138,Whole Body,4
+Fusion/category,q0139,0139,Outwear,6
+Fusion/category,q0140,0140,Whole Body,2
+Fusion/category,q0141,0141,Upper Body,2
+Fusion/category,q0142,0142,Bags,195
+Fusion/category,q0143,0143,Upper Body,8
+Fusion/category,q0144,0144,Outwear,53
+Fusion/category,q0145,0145,Outwear,1
+Fusion/category,q0146,0146,Lower Body,3
+Fusion/category,q0147,0147,Bags,1
+Fusion/category,q0148,0148,Lower Body,2
+Fusion/category,q0149,0149,Bags,41
+Fusion/category,q0150,0150,Whole Body,1
+Fusion/category,q0151,0151,Lower Body,2
+Fusion/category,q0152,0152,Outwear,53
+Fusion/category,q0153,0153,Upper Body,1
+Fusion/category,q0154,0154,Upper Body,59
+Fusion/category,q0155,0155,Upper Body,24
+Fusion/category,q0156,0156,Outwear,27
+Fusion/category,q0157,0157,Lower Body,3
+Fusion/category,q0158,0158,Outwear,1
+Fusion/category,q0159,0159,Lower Body,2
+Fusion/category,q0160,0160,Whole Body,5
+Fusion/category,q0161,0161,Upper Body,12
+Fusion/category,q0162,0162,Outwear,2
+Fusion/category,q0163,0163,Lower Body,37
+Fusion/category,q0164,0164,Outwear,1
+Fusion/category,q0165,0165,Outwear,1
+Fusion/category,q0166,0166,Whole Body,39
+Fusion/category,q0167,0167,Outwear,42
+Fusion/category,q0168,0168,Outwear,1
+Fusion/category,q0169,0169,Upper Body,2
+Fusion/category,q0170,0170,Bags,144
+Fusion/category,q0171,0171,Lower Body,1
+Fusion/category,q0172,0172,Bags,206
+Fusion/category,q0173,0173,Whole Body,36
+Fusion/category,q0174,0174,Lower Body,6
+Fusion/category,q0175,0175,Outwear,84
+Fusion/category,q0176,0176,Lower Body,113
+Fusion/category,q0177,0177,Bags,230
+Fusion/category,q0178,0178,Lower Body,110
+Fusion/category,q0179,0179,Whole Body,24
+Fusion/category,q0180,0180,Upper Body,78
+Fusion/category,q0181,0181,Outwear,2
+Fusion/category,q0182,0182,Head,20
+Fusion/category,q0183,0183,Upper Body,15
+Fusion/category,q0184,0184,Whole Body,52
+Fusion/category,q0185,0185,Whole Body,22
+Fusion/category,q0186,0186,Bags,56
+Fusion/category,q0187,0187,Lower Body,24
+Fusion/category,q0188,0188,Bags,158
+Fusion/category,q0189,0189,Whole Body,3
+Fusion/category,q0190,0190,Bags,178
+Fusion/category,q0191,0191,Outwear,1
+Fusion/category,q0192,0192,Bags,125
+Fusion/category,q0193,0193,Neck,12
+Fusion/category,q0194,0194,Lower Body,1
+Fusion/category,q0195,0195,Whole Body,38
+Fusion/category,q0196,0196,Whole Body,6
+Fusion/category,q0197,0197,Whole Body,7
+Fusion/category,q0198,0198,Whole Body,1
+Fusion/category,q0199,0199,Bags,4
+Fusion/category,q0200,0200,Outwear,18
+Fusion/category,q0201,0201,Lower Body,1
+Fusion/category,q0202,0202,Whole Body,1
+Fusion/category,q0203,0203,Lower Body,93
+Fusion/category,q0204,0204,Lower Body,7
+Fusion/category,q0205,0205,Lower Body,81
+Fusion/category,q0206,0206,Outwear,112
+Fusion/category,q0207,0207,Whole Body,11
+Fusion/category,q0208,0208,Whole Body,1
+Fusion/category,q0209,0209,Outwear,1
+Fusion/category,q0210,0210,Whole Body,1
+Fusion/category,q0211,0211,Upper Body,48
+Fusion/category,q0212,0212,Bags,137
+Fusion/category,q0213,0213,Whole Body,1
+Fusion/category,q0214,0214,Upper Body,34
+Fusion/category,q0215,0215,Outwear,1
+Fusion/category,q0216,0216,Whole Body,3
+Fusion/category,q0217,0217,Whole Body,21
+Fusion/category,q0218,0218,Lower Body,61
+Fusion/category,q0219,0219,Lower Body,183
+Fusion/category,q0220,0220,Lower Body,1
+Fusion/category,q0221,0221,Upper Body,38
+Fusion/category,q0222,0222,Head,2
+Fusion/category,q0223,0223,Outwear,8
+Fusion/category,q0224,0224,Outwear,2
+Fusion/category,q0225,0225,Whole Body,3
+Fusion/category,q0226,0226,Upper Body,1
+Fusion/category,q0227,0227,Outwear,22
+Fusion/category,q0228,0228,Whole Body,1
+Fusion/category,q0229,0229,Whole Body,1
+Fusion/category,q0230,0230,Lower Body,11
+Fusion/category,q0231,0231,Upper Body,6
+Fusion/category,q0232,0232,Lower Body,2
+Fusion/category,q0233,0233,Upper Body,8
+Fusion/category,q0234,0234,Outwear,10
+Fusion/category,q0235,0235,Bags,235
+Fusion/category,q0236,0236,Whole Body,1
+Fusion/category,q0237,0237,Outwear,66
+Fusion/category,q0238,0238,Lower Body,2
+Fusion/category,q0239,0239,Bags,216

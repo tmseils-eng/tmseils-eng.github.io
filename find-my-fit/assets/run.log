@@ -1,0 +1,13 @@
+epoch 1 {'epoch': 1, 'loss': 4.098703054281382, 'train_accuracy': 0.049679487179487176}
+epoch 2 {'epoch': 2, 'loss': 2.965222725501427, 'train_accuracy': 0.1482371794871795}
+epoch 3 {'epoch': 3, 'loss': 2.381042119784233, 'train_accuracy': 0.25240384615384615}
+epoch 4 {'epoch': 4, 'loss': 2.0632963486206837, 'train_accuracy': 0.33573717948717946}
+epoch 5 {'epoch': 5, 'loss': 1.8158867603693254, 'train_accuracy': 0.3998397435897436}
+epoch 6 {'epoch': 6, 'loss': 1.581727174612192, 'train_accuracy': 0.4495192307692308}
+epoch 7 {'epoch': 7, 'loss': 1.289159887876266, 'train_accuracy': 0.5584935897435898}
+epoch 8 {'epoch': 8, 'loss': 1.1834242924665794, 'train_accuracy': 0.5865384615384616}
+epoch 9 {'epoch': 9, 'loss': 1.21013120504526, 'train_accuracy': 0.5761217948717948}
+epoch 10 {'epoch': 10, 'loss': 0.9809051171327249, 'train_accuracy': 0.6698717948717948}
+epoch 11 {'epoch': 11, 'loss': 1.006140180123158, 'train_accuracy': 0.6378205128205128}
+epoch 12 {'epoch': 12, 'loss': 0.8570909928052853, 'train_accuracy': 0.7003205128205128}
+DONE [('HSV', 'full', 0.25), ('HOG', 'full', 0.056), ('CNN', 'full', 0.622), ('Fusion', 'full', 0.717), ('HSV', 'crop', 0.589), ('HOG', 'crop', 0.306), ('CNN', 'crop', 0.861), ('Fusion', 'crop', 0.894), ('HSV', 'mask', 0.7), ('HOG', 'mask', 0.467), ('CNN', 'mask', 0.922), ('Fusion', 'mask', 0.928)]

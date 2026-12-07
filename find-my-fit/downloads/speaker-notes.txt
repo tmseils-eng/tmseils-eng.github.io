@@ -1,0 +1,17 @@
+Slide 1:
+Imagine seeing a piece of clothing online without knowing its brand or name. Find My Fit studies exact-item retrieval from a fixed catalog. The question is whether ignoring irrelevant background improves matching. This measured synthetic example goes from rank 28 to rank one when the garment is isolated. I test both a controlled synthetic study and a real-photo study.
+
+Slide 2:
+The synthetic experiment trains a small CNN on 96 garment identities and holds out 60 new identities, with three independently generated query views each. I vary clutter, rotation, scale, illumination and occlusion. The second experiment uses 240 distinct scene and product image pairs from LRVS-Fashion because DeepFashion2 access was delayed. Each query has one correct item and every method uses the same gallery. I report Top-1, Top-5, and mean reciprocal rank.
+
+Slide 3:
+I compare HSV color, HOG shape, learned representations, and fixed weighted cosine fusion. In the synthetic study, the learned model is a four-layer CNN trained on generated garments. I test full images, annotation crops and oracle masks. In the real study, I use pretrained ImageNet MobileNetV3-Small instead. I keep the product gallery fixed and vary only the query: full, center crop, or a region chosen using its supplied category label. These are heuristic crops, not automatic detections. The fusion weights are fixed and not tuned on the test set.
+
+Slide 4:
+The synthetic results show a consistent improvement across all four methods when isolating the garment. HSV rises from 25 to 70 percent Top-1, CNN rises from 62.2 to 92.2, and fusion reaches 92.8 percent Top-1 and 100 percent Top-5 with masks. Fusion's paired improvement is 21.1 percentage points, with a bootstrap interval of roughly 15 to 27 points. Masking corrects 40 failures and introduces two regressions. The result supports the hypothesis under controlled nuisance variation, although masks use oracle annotations and the synthetic catalog is small.
+
+Slide 5:
+On real photographs, the gallery is much harder: 240 products with different poses, backgrounds and lighting. Full-image MobileNetV3 reaches 10 percent Top-1; center crop reaches 17.5 and category-guided crop reaches 22.1. The paired improvement is 12.1 percentage points, with an interval of 7.9 to 16.3. Fusion with category crops reaches 23.3 percent Top-1 and 42.1 percent Top-5. This provides evidence that simple query cropping helps on real photos too. HOG gains are uncertain, and the raw synthetic and real accuracy values are not directly comparable.
+
+Slide 6:
+The central takeaway is that foreground handling is important for visual retrieval, but it does not solve exact-item matching. Some crops miss useful context; some garments look alike. The synthetic oracle masks and real supplied category labels are important limitations. The real subset is not the official benchmark, and automatic localization and larger galleries remain future work. The website includes measured rankings, methods, code and the checkpoint reports. Thank you.

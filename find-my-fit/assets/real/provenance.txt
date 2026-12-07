@@ -1,0 +1,7 @@
+LRVS-Fashion test products, DOI 10.5281/zenodo.11189943
+Source: https://zenodo.org/records/11189943/files/products.parquet?download=1
+Source MD5: 1489eaf4fe1a3d5dd4566d4c7720ca04
+Seed: 566
+Selected pairs: 240
+All categories eligible; exact duplicate image bytes and repeated IDs excluded.
+Non-commercial academic research only. Do not publish the raw images or this bundle.
